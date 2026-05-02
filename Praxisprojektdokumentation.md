@@ -65,40 +65,38 @@ In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfl�
 
 **Deadline:** 24.05.2026
 
-In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins ein Konzept entwickelt.
+In dieser Phase wird die konzipierte Benutzeroberfläche prototypisch umgesetzt und im Hinblick auf die erste Forschungsfrage erprobt.
 
 ### 4. Meilenstein: Technische Analyse Office.js
 
 **Deadline:** 07.06.2026
 
-In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins ein Konzept entwickelt.
+In dieser Phase werden die technischen Möglichkeiten und Grenzen der Office.js API systematisch untersucht und dokumentiert.
 
 ### 5. Meilenstein: POC zu Fragestellung 2
 
 **Deadline:** 14.06.2026
 
-In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins ein Konzept entwickelt.
+In dieser Phase wird die technische Machbarkeit des Add-ins erprobt im Hinblick auf die zweite Forschungsfrage.
 
-### 6. Meilenstein: Design Mock-Up erstellen
-
-**Deadline:** 21.06.2026
-
-In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins ein Konzept entwickelt.
-
-### 7. Meilenstein: Implementierung
+### 6. Meilenstein: Implementierung
 
 **Deadline:** 05.07.2026
 
-In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins ein Konzept entwickelt.
+In dieser Phase wird das Add-in vollständig entwickelt und umgesetzt.
 
-### 8. Meilenstein: Abschlussvortrag
+### 7. Meilenstein: Abschlussvortrag
 
 **Deadline:** 06.07.2026 - 31.07.2026
 
-In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins ein Konzept entwickelt.
+In dieser Phase werden die Ergebnisse des Projekts zusammengefasst und präsentiert.
 
-### 9. Meilenstein: Wissenschaftliche Arbeit
+### 8. Meilenstein: Wissenschaftliche Arbeit
 
 **Deadline:** 09.08.2026
 
-In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins ein Konzept entwickelt.
+In dieser Phase werden die gewonnenen Erkenntnisse und Ergebnisse des Projekts schriftlich dokumentiert und ausgearbeitet.
+
+***
+
+## Verweis auf relevante Fachliteratur 
