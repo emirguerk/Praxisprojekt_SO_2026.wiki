@@ -20,6 +20,13 @@ Der Schwerpunkt dieser Arbeit umfasst zwei Bereiche. Zum einen soll untersucht w
 ## Forschungsfragen
 
 * Wie kann die Benutzeroberfläche eines Word Online Add-ins gestaltet werden, um die Erstellung von Diagrammen aus tabellarischen Daten effizient und nachvollziehbar zu gestalten?
+
 * Welche technischen Möglichkeiten und Grenzen bietet die Office.js API für die Entwicklung eines Diagramm-Add-ins in Word Online, und wie beeinflussen diese die Nutzbarkeit der Anwendung?
 
 ***
+
+## Relevanz und Praxisbezug
+
+Die fehlende Diagrammfunktion betrifft Millionen von Nutzern die täglich mit Word Online arbeiten. Da kein Add-in im Microsoft Marketplace aktuell nicht existiert, besteht eine Marktlücke die bisher nicht adressiert wurde. Diese Arbeit löst damit ein Problem das viele Nutzer von Word Online täglich betrifft.
+
+Der Praxisbezug dieser Arbeit ist ein funktionierendes Add-in das direkt in Word Online eingesetzt werden kann. Die Arbeit richtet sich an alle Nutzer die Word Online als Arbeitsumgebung nutzen und dabei auf Diagramme angewiesen sind. Dazu gehören Büromitarbeiter die Berichte erstellen oder Studierende die wissenschaftliche Arbeiten verfassen oder Projektmanager die regelmäßig Daten in Dokumenten visualisieren.
