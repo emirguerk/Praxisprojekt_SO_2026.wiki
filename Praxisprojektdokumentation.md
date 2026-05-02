@@ -99,4 +99,4 @@ In dieser Phase werden die gewonnenen Erkenntnisse und Ergebnisse des Projekts s
 
 ***
 
-## Verweis auf relevante Fachliteratur 
+## Verweis auf Fachliteratur 
