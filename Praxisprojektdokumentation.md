@@ -7,3 +7,7 @@ Nutzer die in Word Online arbeiten und Diagramme in ihre Dokumente einbinden mö
 Dieser Prozess bringt mehrere Probleme mit sich. Beim Kopieren aus Excel Online und Einfügen in Word Online gehen Formatierungen, Beschreibungen, Alt-Texte und Untertitel verloren. Bei jeder Aktualisierung der Daten beginnt der gesamte Prozess von vorne. Darüber hinaus benötigen Nutzer Excel Kenntnisse obwohl sie eigentlich nur ein Dokument in Word Online erstellen möchten.
 
 ***
+
+## Zielsetzung
+Ziel dieses Projekts ist die Entwicklung eines Add-ins für Word Online, mit dem Nutzer direkt in Word Online Diagramme aus ihren Daten erstellen und einfügen können, ohne einen umständlichen Umweg über Excel Online machen zu müssen.
+Der Schwerpunkt dieser Arbeit hat zwei bestimmte Aufgaben. Zum einen soll untersucht werden was Nutzer von einer solchen Lösung erwarten und wie die Benutzeroberfläche gestaltet sein muss damit sie einfach bedienbar ist. Zum anderen soll geprüft werden was technisch mit der Office.js API möglich ist und wo ihre Grenzen liegen.
