@@ -1,4 +1,4 @@
-# Gestaltung der Benutzeroberfläche und Entwicklung eines Diagramm-Add-ins für Word Online unter Berücksichtigung des Nutzungskontextes und der technischen Grenzen der Office.js API
+# Exposé – Gestaltung der Benutzeroberfläche und Entwicklung eines Diagramm-Add-ins für Word Online unter Berücksichtigung des Nutzungskontextes und der technischen Grenzen der Office.js API
 
 ## Ausgangssituation
 
