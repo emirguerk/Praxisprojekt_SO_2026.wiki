@@ -1,35 +1,26 @@
 ## Concept Map
 
-<img width="1000" height="600" alt="Concept Map" src="https://github.com/user-attachments/assets/7f7d9bf7-2b76-4b61-a254-d433aa1ec0d6" />
+<img width="1000" height="600" alt="Concept Map aus Miro" src="https://github.com/user-attachments/assets/7f7d9bf7-2b76-4b61-a254-d433aa1ec0d6" />
 
-## Forschungsfragen bilden
+## Meilenstein und Zeitplan festlegen
 
-* Wie kann die Benutzeroberfläche eines Word Online Add-ins gestaltet werden, um die Erstellung von Diagrammen aus tabellarischen Daten effizient und nachvollziehbar zu gestalten?
+<img width="500" height="1800" alt="Meilenstein und Zeitplan aus Miro" src="https://github.com/user-attachments/assets/a75714b4-4457-4fc7-ac72-1fcd508bc7e0" />
 
-* Welche technischen Möglichkeiten und Grenzen bietet die Office.js API für die Entwicklung eines Diagramm-Add-ins in Word Online, und wie beeinflussen diese die Nutzbarkeit der Anwendung?
+**Wichtiger Hinweis:** Ablaufschritte in einem Meilenstein sind nicht fest und können wären der Arbeit sich erweitern und verändern
 
 ## Quellensuche
 
-* Microsoft Support: [How can I add "charts" to "insert" options in online Office 365 word?](https://learn.microsoft.com/en-us/answers/questions/5378832/how-can-i-add-charts-to-insert-options-in-online-o)
+<img width="500" height="500" alt="Quellensuche aus Miro" src="https://github.com/user-attachments/assets/a2ffc89d-5756-4967-8c66-0c1f11707bc1" />
 
-* Microsoft Support: [Insert a chart from an Excel spreadsheet into Word](https://support.microsoft.com/en-us/office/insert-a-chart-from-an-excel-spreadsheet-into-word-0b4d40a5-3544-4dcd-b28f-ba82a9b9f1e1)
+## Add-In als Basis Grundgerüst aufbauen für POC Tests
 
-* Microsoft 365 Blog: [Why you should use Office for the web](https://techcommunity.microsoft.com/blog/microsoft_365blog/why-you-should-use-office-for-the-web/567060)
+* Repo wurde erstellt: [Praxisprojekt_SO_2026](https://github.com/emirguerk/Praxisprojekt_SO_2026)
+* Typescript Konfiguration einbauen
+* Einfachen Express server bauen: [Learn Express JS In 35 Minutes](https://www.youtube.com/watch?v=SccSCuHhOw0&t=1071s)
+* Manifest erstellen: [Office-Add-Ins mit dem reinen Add-In-Manifest](https://learn.microsoft.com/de-de/office/dev/add-ins/develop/xml-manifest-overview?tabs=tabid-1)
+* Hello Word Add In als Grundgerüst: [Hello Word Add-In Guide](https://github.com/OfficeDev/Office-Add-in-samples/blob/main/Samples/hello-world/word-hello-world/README.md)
 
-* Microsoft Word Javascript API Referenz: [Microsoft Build 2026](https://learn.microsoft.com/de-de/javascript/api/word?view=word-js-preview)
+## Github-Wiki mit Homepage als Exposé
 
-* Microsoft Word Javascript API Referenz: [Word JavaScript preview APIs](https://learn.microsoft.com/en-us/javascript/api/requirement-sets/word/word-preview-apis?view=word-js-preview)
+**Link:** [Github-Wiki Homepage](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki)
 
-* Microsoft Word Javascript API Referenz: [Word JavaScript API requirement sets](https://learn.microsoft.com/en-us/javascript/api/requirement-sets/word/word-api-requirement-sets?view=word-js-preview)
-
-* Usability Heuristics: [10 Usability Heuristics for User Interface Design](https://www.nngroup.com/articles/ten-usability-heuristics/)
-
-* Basiswissen Usability und User Experience: [Usability und User Experience](https://content-select.com/de/portal/media/view/63fefb01-55dc-4381-873e-004bac1b0009?forceauth=1)
-
-* Martkanalyse: 
-  
-  * [Google Docs Charts](https://support.google.com/docs/topic/1361474?hl=de&sjid=17704137852259076592-EU)
-
-  * [Datawrapper](https://www.datawrapper.de/)
-
-  * [Flourish](https://flourish.studio/)
