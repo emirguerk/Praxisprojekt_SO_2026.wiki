@@ -44,3 +44,61 @@ Der Praxisbezug dieser Arbeit ist ein funktionierendes Add-in das direkt in Word
 * Konzeption und prototypische Umsetzung der Benutzeroberfläche des Add-ins
 
 * Funktionierendes Word Online Add-in das Nutzern ermöglicht aus Tabellen Daten Diagramme zu erstellen und direkt in Word Online einzufügen
+
+***
+
+## Arbeitsschritte und Zeitplanung
+
+### 1. Meilenstein: Planung und Zeitplan festlegen
+
+**Deadline:** 03.05.2026
+
+In dieser Phase werden die theoretischen und organisatorischen Grundlagen des Projekts erarbeitet.
+
+### 2. Meilenstein: UX Konzept aufstellen
+
+**Deadline:** 17.05.2026
+
+In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins ein Konzept entwickelt.
+
+### 3. Meilenstein: POC UX zu Fragestellung 1
+
+**Deadline:** 24.05.2026
+
+In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins ein Konzept entwickelt.
+
+### 4. Meilenstein: Technische Analyse Office.js
+
+**Deadline:** 07.06.2026
+
+In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins ein Konzept entwickelt.
+
+### 5. Meilenstein: POC zu Fragestellung 2
+
+**Deadline:** 14.06.2026
+
+In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins ein Konzept entwickelt.
+
+### 6. Meilenstein: Design Mock-Up erstellen
+
+**Deadline:** 21.06.2026
+
+In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins ein Konzept entwickelt.
+
+### 7. Meilenstein: Implementierung
+
+**Deadline:** 05.07.2026
+
+In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins ein Konzept entwickelt.
+
+### 8. Meilenstein: Abschlussvortrag
+
+**Deadline:** 06.07.2026 - 31.07.2026
+
+In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins ein Konzept entwickelt.
+
+### 9. Meilenstein: Wissenschaftliche Arbeit
+
+**Deadline:** 09.08.2026
+
+In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins ein Konzept entwickelt.
