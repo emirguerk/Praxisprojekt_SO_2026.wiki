@@ -119,8 +119,8 @@ In dieser Phase werden die gewonnenen Erkenntnisse und Ergebnisse des Projekts s
 
 * Martkanalyse: 
   
-  * (Google Docs Charts)[https://support.google.com/docs/topic/1361474?hl=de&sjid=17704137852259076592-EU]
+  * [Google Docs Charts](https://support.google.com/docs/topic/1361474?hl=de&sjid=17704137852259076592-EU)
 
-  * (Datawrapper)[https://www.datawrapper.de/]
+  * [Datawrapper](https://www.datawrapper.de/)
 
-  * (Flourish)[https://flourish.studio/]
+  * [Flourish](https://flourish.studio/)
