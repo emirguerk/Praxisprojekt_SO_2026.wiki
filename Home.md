@@ -53,7 +53,7 @@ Der Praxisbezug dieser Arbeit ist ein funktionierendes Add-in das direkt in Word
 
 **Deadline:** 03.05.2026
 
-In dieser Phase werden die theoretischen und organisatorischen Grundlagen des Projekts erarbeitet.
+In dieser Phase werden die theoretischen und organisatorischen Grundlagen des Projekts erarbeitet. (**More:** [Meilenstein 1](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Meilenstein-1))
 
 ### Meilenstein 2: UX Konzept aufstellen
 
