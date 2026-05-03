@@ -9,6 +9,7 @@
 **Was wurde gemacht?**
 
 * Concept-Map erstellt
+* Technische Architektur Entscheidungen
 * Meilenstein und Zeitplan festlegen
 * Quellensuche
 * 10 - Mögliche Titel
