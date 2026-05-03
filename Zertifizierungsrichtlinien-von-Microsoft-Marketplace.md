@@ -30,3 +30,6 @@
 
 ## 1120 Office-Add-ins: Word, Excel, PowerPoint und Outlook - [Link](https://learn.microsoft.com/en-us/legal/marketplace/certification-policies#1120-office-add-ins-word-excel-powerpoint-and-outlook)
 
+* **[1120.1 Angebotsanforderungen](https://learn.microsoft.com/en-us/legal/marketplace/certification-policies#11201-offer-requirements): ** Alle Office‑Add‑ins müssen technisch auf dem neuesten Stand sein. Dazu gehört, dass sie immer die aktuelle Version von office.js verwenden und das neueste Manifestschema einsetzen. Im Manifest muss außerdem eine gültige Support‑URL stehen. Ein Icon ist Pflicht, und der SourceLocation‑Link muss auf eine funktionierende, gültige Webadresse zeigen. Wenn das Add‑in aktualisiert wird, muss die Versionsnummer im Manifest erhöht werden, damit Office das Update erkennt.
+
+* **[1120.3 Funktionalität](https://learn.microsoft.com/en-us/legal/marketplace/certification-policies#11203-functionality):** Add‑ins müssen so gestaltet sein, dass sie die Designrichtlinien einhalten und den Nutzer nicht beeinträchtigen.  Sie müssen vollständig mit den Browsern funktionieren. Add‑ins müssen auf allen Plattformen funktionieren, die die Manifest unterstützen. Dazu gehört Office im Web.
