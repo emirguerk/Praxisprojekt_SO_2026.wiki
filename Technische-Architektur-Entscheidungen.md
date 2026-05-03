@@ -21,7 +21,7 @@ Für die Entwicklung des Add-ins standen zwei grundlegende Ansätze zur Auswahl.
 |  | Nutzer müssen Berechtigungen erlauben um Zugriff auf OneDrive zu erhalten |
 |  | Erheblich mehr Entwicklungsaufwand  |
 
-**Entscheidung:** Word Online Add-in ohne Graph API
+**Entscheidung:** Word Online Add-in ohne Graph API, da der Nutzer die Daten direkt im Add-in eingeben kann ist ein Zugriff auf externe Dienste nicht notwendig. Die Graph API würde zusätzliche Komplexität einführen und den Fokus von die Forschungsfragen ablenken.
 
 ***
 
@@ -56,4 +56,4 @@ Für die Erstellung der Diagramme im Add-in standen mehrere Bibliotheken zur Aus
 | eingebauten Animationen |  |
 
 
-**Entscheidung:** ApexCharts.js
+**Entscheidung:** Da sich Chart.js und ApexCharts.js in ihrem Features ähneln fiel die Entscheidung auf ApexCharts.js, weil es ein moderneres Design hat und der eingebauten Animationen, die dem Nutzer eine Vorschau ermöglichen.
