@@ -53,7 +53,14 @@ Der Praxisbezug dieser Arbeit ist ein funktionierendes Add-in das direkt in Word
 
 **Deadline:** 03.05.2026
 
-In dieser Phase werden die theoretischen und organisatorischen Grundlagen des Projekts erarbeitet. **Link:** [Meilenstein 1](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Meilenstein-1)
+In dieser Phase werden die theoretischen und organisatorischen Grundlagen des Projekts erarbeitet:
+
+* [Concept-Map erstellen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Concept%E2%80%90Map)
+* [Meilenstein und Zeitplan festlegen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Meilenstein-und-Zeitplan-Planung)
+* [Quellensuche](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Quellensuche)
+* [10 - Mögliche Titel](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Projekt%E2%80%90Titel)
+* [Exposé Homepage](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki)
+* [Add‐In Grundgerüst aufbauen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Add%E2%80%90In-Grundger%C3%BCst)
 
 ### Meilenstein 2: UX Konzept aufstellen
 
