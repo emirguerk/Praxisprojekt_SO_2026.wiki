@@ -74,10 +74,10 @@ Das Projekt wird nutzerzentriert durchgeführt und gliedert sich in folgende Pha
 In dieser Phase werden die theoretischen und organisatorischen Grundlagen des Projekts erarbeitet:
 
 * [Concept-Map erstellen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Concept%E2%80%90Map)
+* [Technische Architektur Entscheidungen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Technische-Architektur-Entscheidungen)
 * [Meilenstein und Zeitplan festlegen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Meilenstein-und-Zeitplan-Planung)
 * [Quellensuche](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Quellensuche)
 * [10 - Mögliche Titel](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Projekt%E2%80%90Titel)
-* [Technische Architektur Entscheidungen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Technische-Architektur-Entscheidungen)
 * [Exposé Homepage](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki)
 * [Add‐In Grundgerüst aufbauen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Add%E2%80%90In-Grundger%C3%BCst)
 * [Rahmenwerk für ein Office Add‐in](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Rahmenwerk-f%C3%BCr-ein-Office-Add%E2%80%90in)
