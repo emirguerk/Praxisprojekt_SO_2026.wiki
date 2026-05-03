@@ -1,6 +1,6 @@
 ## Add-in Architektur
 
-Für die Entwicklung des Add-ins standen zwei grundlegende Ansätze zur Auswahl. Entweder könnte das Add-in vollständig als Word‑Online‑Lösung werden oder es sollte über die Microsoft Graph API erweitert werden. Durch die Einbindung der Graph API wäre ein Zugriff auf Excel Online möglich, um Daten aus eine Excel Tabelle zu lesen.
+Für die Entwicklung des Add-ins standen zwei grundlegende Ansätze zur Auswahl. Entweder könnte das Add-in vollständig als Word‑Online‑Lösung werden oder es sollte über die [Microsoft Graph API](https://learn.microsoft.com/de-de/graph/use-the-api) erweitert werden. Durch die Einbindung der Graph API wäre ein Zugriff auf Excel Online möglich, um Daten aus eine Excel Tabelle zu lesen.
 
 **Word Online Add-in (ohne Graph API):**
 
