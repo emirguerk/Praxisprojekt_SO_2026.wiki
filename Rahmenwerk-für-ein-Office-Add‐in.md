@@ -31,3 +31,13 @@
 * **[1120.1 Angebotsanforderungen](https://learn.microsoft.com/en-us/legal/marketplace/certification-policies#11201-offer-requirements):** Alle Office‑Add‑ins müssen technisch auf dem neuesten Stand sein. Dazu gehört, dass sie immer die aktuelle Version von office.js verwenden und das neueste Manifestschema einsetzen. Im Manifest muss außerdem eine gültige Support‑URL stehen. Ein Icon ist Pflicht, und der SourceLocation‑Link muss auf eine funktionierende, gültige Webadresse zeigen. Wenn das Add‑in aktualisiert wird, muss die Versionsnummer im Manifest erhöht werden, damit Office das Update erkennt.
 
 * **[1120.3 Funktionalität](https://learn.microsoft.com/en-us/legal/marketplace/certification-policies#11203-functionality):** Add‑ins müssen so gestaltet sein, dass sie die Designrichtlinien einhalten und den Nutzer nicht beeinträchtigen.  Sie müssen vollständig mit den Browsern funktionieren. Add‑ins müssen auf allen Plattformen funktionieren, die die Manifest unterstützen. Dazu gehört Office im Web.
+
+***
+
+## Datenschutz und Sicherheit für Office-Add-ins
+
+* **[Prozesssicherheit](https://learn.microsoft.com/en-us/office/dev/add-ins/concepts/privacy-and-security?tabs=jsonmanifest#process-security):** Office‑Add‑ins müssen so aufgebaut, dass sie sicher ausgeführt werden können und das Nutzererlebnis nicht beeinträchtigen. Modale Dialoge wie _alert_, _confirm _oder _prompt_ sind nicht erlaubt, weil sie den Ablauf blockieren würden.
+
+* **[Webclients](https://learn.microsoft.com/en-us/office/dev/add-ins/concepts/privacy-and-security?tabs=jsonmanifest#web-clients):** Die Funktionen der Add‑ins wird im Browser durch die JavaScript‑API für Office ermöglicht, der den gesamten Lebenszyklus des Add‑ins steuert und die Kommunikation zwischen Add‑in und Web‑Client regelt.
+
+* **[Verhindern von bösartigem Crosssite-Scripting](https://learn.microsoft.com/en-us/office/dev/add-ins/concepts/privacy-and-security?tabs=jsonmanifest#prevent-malicious-cross-site-scripting):** Ein Office‑Add‑in muss immer so entwickelt werden, dass es nicht durch bösartige Eingaben angreifbar ist. Deshalb sollten Entwickler Benutzereingaben immer so verarbeiten, dass kein fremdes JavaScript innerhalb der eigenen Domain ausgeführt werden kann. Dazu gehört, dass man statt _innerHTML_ möglichst _innerText_ oder _textContent_ verwendet. Für URLs sollten Eingaben immer mit _encodeURI_ oder _encodeURIComponent_ kodiert werden.
