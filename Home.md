@@ -61,7 +61,7 @@ In dieser Phase werden die theoretischen und organisatorischen Grundlagen des Pr
 * [10 - Mögliche Titel](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Projekt%E2%80%90Titel)
 * [Exposé Homepage](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki)
 * [Add‐In Grundgerüst aufbauen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Add%E2%80%90In-Grundger%C3%BCst)
-* [Rahmenwerk für ein Office Add‐in](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Zertifizierungsrichtlinien-von-Microsoft-Marketplace)
+* [Rahmenwerk für ein Office Add‐in](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Rahmenwerk-f%C3%BCr-ein-Office-Add%E2%80%90in)
 
 ### Meilenstein 2: UX Konzept aufstellen
 
