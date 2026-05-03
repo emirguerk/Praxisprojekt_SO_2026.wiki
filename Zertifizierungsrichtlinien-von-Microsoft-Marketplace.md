@@ -24,8 +24,6 @@
 
 * **[100.12-Funktionalität](https://learn.microsoft.com/en-us/legal/marketplace/certification-policies#10012-functionality):** Ein Angebot muss das leisten, was in der Beschreibung versprochen wird. Die Funktionen und Ergebnisse müssen also wirklich so funktionieren, wie sie dargestellt werden. Die Benutzeroberfläche darf nicht unfertig wirken. Sie sollte leicht verständlich sein, sodass Nutzer einfache Aufgaben ohne zusätzliche Dokumentation ausführen können. Außerdem sollte das Angebot gut reagieren. Wenn etwas länger dauert, muss eine Ladeanzeige oder ein Hinweis erscheinen, damit Nutzer wissen, dass der Vorgang noch läuft.
 
-* **[100.13 Geschäftsanforderungen](https://learn.microsoft.com/en-us/legal/marketplace/certification-policies#10013-business-requirements)**
-
 ***
 
 ## 1120 Office-Add-ins: Word, Excel, PowerPoint und Outlook - [Link](https://learn.microsoft.com/en-us/legal/marketplace/certification-policies#1120-office-add-ins-word-excel-powerpoint-and-outlook)
