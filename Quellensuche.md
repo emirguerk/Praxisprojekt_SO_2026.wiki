@@ -14,6 +14,8 @@ Während der Projektplanung wurden geeignete Quellen zur Problemstellung und den
 
 * Basiswissen Usability und User Experience: [Usability und User Experience](https://content-select.com/de/portal/media/view/63fefb01-55dc-4381-873e-004bac1b0009?forceauth=1)
 
+* Webdesign: [Interfacedesign - Screendesign - Mobiles Webdesign](https://doi.org/10.1007/978-3-662-53918-7)
+
 * Martkanalyse: 
   
   * [Google Docs Charts](https://support.google.com/docs/topic/1361474?hl=de&sjid=17704137852259076592-EU)
