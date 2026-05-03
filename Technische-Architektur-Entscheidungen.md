@@ -25,3 +25,35 @@ Für die Entwicklung des Add-ins standen zwei grundlegende Ansätze zur Auswahl.
 
 ***
 
+## Chart Bibliothek
+
+Für die Erstellung der Diagramme im Add-in standen mehrere Bibliotheken zur Auswahl.
+
+**OOXML:**
+
+| Vorteile  | Nachteile |
+|-----------|-----------|
+| Erzeugt Word Charts die man direkt ins Word Dokument einbinden kann | Keine native Chart Funktion in der Office.js API vorhanden |
+| Kein externes Rendering nötig von Bibliotheken | Manuelle XML Generierung ist sehr komplex |
+|  | Hunderte Zeilen XML|
+| | Nicht wartbar und schwer zu debuggen |
+
+**Chart.js:**
+
+| Vorteile  | Nachteile |
+|-----------|-----------|
+| Canvas basiert und über eine Base64 ins Word Dokument eingefügt werden | Standarddesign ist eher schlicht |
+| Unterstützt Balken, Linien und Kreisdiagramme | Keine eingebauten Animationen |
+| Keine zusätzliche Abhängigkeit notewendig | |
+
+**ApexCharts.js:**
+
+| Vorteile  | Nachteile |
+|-----------|-----------|
+| Mehr erweiterte Features als Charts.js | SVG basiert, muss zuerst in ein Canvas konvertiert werden um es in Word Dokument einzufügen |
+| Moderneres Design |  |
+| Unterstützt Balken, Linien und Kreisdiagramme |  |
+| eingebauten Animationen |  |
+
+
+**Entscheidung:** ApexCharts.js
