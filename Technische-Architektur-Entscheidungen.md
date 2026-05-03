@@ -29,7 +29,7 @@ Für die Entwicklung des Add-ins standen zwei grundlegende Ansätze zur Auswahl.
 
 Für die Erstellung der Diagramme im Add-in standen mehrere Bibliotheken zur Auswahl.
 
-**OOXML:**
+**[OOXML](https://learn.microsoft.com/de-de/office/open-xml/open-xml-sdk):**
 
 | Vorteile  | Nachteile |
 |-----------|-----------|
@@ -38,7 +38,7 @@ Für die Erstellung der Diagramme im Add-in standen mehrere Bibliotheken zur Aus
 |  | Hunderte Zeilen XML|
 | | Nicht wartbar und schwer zu debuggen |
 
-**Chart.js:**
+**[Chart.js](https://www.chartjs.org/):**
 
 | Vorteile  | Nachteile |
 |-----------|-----------|
@@ -46,7 +46,7 @@ Für die Erstellung der Diagramme im Add-in standen mehrere Bibliotheken zur Aus
 | Unterstützt Balken, Linien und Kreisdiagramme | Keine eingebauten Animationen |
 | Keine zusätzliche Abhängigkeit notewendig | |
 
-**ApexCharts.js:**
+**[ApexCharts.js](https://apexcharts.com/):**
 
 | Vorteile  | Nachteile |
 |-----------|-----------|
