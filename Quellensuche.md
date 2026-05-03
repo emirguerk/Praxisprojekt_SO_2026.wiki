@@ -1,4 +1,4 @@
-Während der Projektplanung wurden geeignete Quellen gesucht für die Problemstellung und Forschungsfragen.
+Während der Projektplanung wurden geeignete Quellen zur Problemstellung und den Forschungsfragen recherchiert.
 
 ## Problemstellung
 
