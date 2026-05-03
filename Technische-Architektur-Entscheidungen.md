@@ -9,7 +9,6 @@ Für die Entwicklung des Add-ins standen zwei grundlegende Ansätze zur Auswahl.
 | Keine Nutzer Authentifizierung notwendig | Kein Zugriff auf Excel Online oder OneDrive |
 | Komplett im Browser lauffähig ohne Backend | Daten müssen manuell vom Nutzer eingegeben werden |
 | Kein Datenschutzproblem da keine persönlichen Nutzerdaten genutzt werden | Keine automatische Synchronisation |
-| Kein Datenschutzproblem da keine persönlichen Nutzerdaten genutzt werden |  |
 | Nutzer müssen sich nicht extra anmelden |  |
 
 **Word Online Add-in (mit Graph API):**
@@ -21,3 +20,8 @@ Für die Entwicklung des Add-ins standen zwei grundlegende Ansätze zur Auswahl.
 |  | Datenschutz und DSGVO Anforderungen müssen eingehalten werden |
 |  | Nutzer müssen Berechtigungen erlauben um Zugriff auf OneDrive zu erhalten |
 |  | Erheblich mehr Entwicklungsaufwand  |
+
+**Entscheidung:** Word Online Add-in ohne Graph API
+
+***
+
