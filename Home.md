@@ -33,6 +33,24 @@ Der Praxisbezug dieser Arbeit ist ein funktionierendes Add-in das direkt in Word
 
 ***
 
+## Methodisches Vorgehen
+
+Das Projekt wird nutzerzentriert durchgeführt und gliedert sich in folgende Phasen:
+
+* **Planung und Grundlagen erarbeiten:** Zu Beginn werden die organisatorischen Grundlagen erarbeitet. Dazu gehören die Auseinandersetzung mit dem Thema, die Recherche relevanter Quellen sowie die Erstellung eines strukturierten Zeitplans.
+
+* **Nutzungskontext analysieren und UX Konzept entwickeln:** In dieser Phase wird untersucht wer das Add-in nutzt und welche Anforderungen sich daraus ergeben. Auf Basis des Nutzungskontextes wird ein Konzept für die Benutzeroberfläche entwickelt.
+
+* **Prototypische Umsetzung der Benutzeroberfläche erproben:** Das entwickelte UX Konzept wird prototypisch umgesetzt und im Hinblick auf die erste Forschungsfrage erprobt.
+
+* **Technische Möglichkeiten und Grenzen der Office.js API untersuchen:** Die Office.js API wird auf ihre Möglichkeiten und Grenzen untersucht und die Ergebnisse werden dokumentiert.
+
+* **Technische Machbarkeit erproben:** Auf Basis der technischen Analyse wird die Machbarkeit des Add-ins erprobt und im Hinblick auf die zweite Forschungsfrage untersucht.
+
+* **Vollständige Implementierung des Add-ins:** Abschließend wird das Add-in vollständig entwickelt und umgesetzt.
+
+***
+
 ## Erwartete Ergebnisse
 
 * Dokumentierter Nutzungskontext als Grundlage für die Gestaltungsentscheidungen
