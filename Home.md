@@ -11,7 +11,7 @@ Dieser Prozess bringt mehrere Probleme mit sich. Beim Kopieren aus Excel Online 
 ***
 
 ## Zielsetzung
-Ziel dieses Projekts ist die Entwicklung eines Add-ins für Word Online, mit dem Nutzer direkt in Word Online Diagramme aus ihren Daten erstellen und einfügen können, ohne einen umständlichen Umweg über Excel Online machen zu müssen.
+Ziel dieses Projekts ist die Entwicklung eines einfachen Protottyps eines Add-ins für Word Online, mit dem Nutzer direkt in Word Online Diagramme aus ihren Daten erstellen und einfügen können, ohne einen umständlichen Umweg über Excel Online machen zu müssen. Das Add-in wird nicht im Microsoft Marketplace veröffentlicht, orientiert sich jedoch an den offiziellen Microsoft Richtlinien für Office Add-ins.
 
 Der Schwerpunkt dieser Arbeit umfasst zwei Bereiche. Zum einen soll untersucht werden was Nutzer von einer solchen Lösung erwarten und wie die Benutzeroberfläche gestaltet sein muss damit sie einfach bedienbar ist. Zum anderen soll geprüft werden was technisch mit der Office.js API möglich ist und wo ihre Grenzen liegen.
 
