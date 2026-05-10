@@ -20,6 +20,6 @@
 
 * Effiziente Diagrammerstellung in Word Online durch ein Office.js Add-in unter Berücksichtigung technischer und gestalterischer Anforderungen
 
-## 10 - Finale Entscheidung
+## Finale Entscheidung
 
 **Finale Entscheidung:** Gestaltung der Benutzeroberfläche und Entwicklung eines Diagramm-Add-ins für Word Online unter Berücksichtigung des Nutzungskontextes und der technischen Grenzen der Office.js API
