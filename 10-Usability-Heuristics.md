@@ -1,1 +1,1 @@
-TBD
+Im folgendem werden 10 Prinzipien für Interaktionsdesign von Jakob Nielsen aufgezählt und untersucht: [more](https://www.nngroup.com/articles/ten-usability-heuristics/)
