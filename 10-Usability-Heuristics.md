@@ -10,16 +10,32 @@ Im folgendem werden 10 Prinzipien für Interaktionsdesign von Jakob Nielsen aufg
 
 ## 3. [Benutzerkontrolle und Freiheit](https://www.nngroup.com/articles/ten-usability-heuristics/#toc-3-user-control-and-freedom-3)
 
+**Nutzerkontrolle und Freiheit** bedeutet dass Nutzer jederzeit die Möglichkeit haben müssen ihre Aktionen rückgängig zu machen und einen Schritt zurückzugehen. Niemand bedient eine Anwendung fehlerfrei. Fehler können passieren und das System muss dem Nutzer einen klaren Ausweg bieten. Das bedeutet, dass es immer eine Möglichkeit geben muss zurückzugehen. Abbruchmöglichkeiten sollen an den Stellen platziert sein wo der Nutzer sie erwartet. Wenn ein Nutzer versehentlich eine Aktion ausführt soll er diese einfach und schnell korrigieren können. Eine Anwendung bei der die Nutzer in einer Situation fest stecken und keine Funktion angeboten wird um zurückzukehren ist für den Nutzer frustrierend.
+
 ## 4. [Konsistenz und Standards](https://www.nngroup.com/articles/ten-usability-heuristics/#toc-4-consistency-and-standards-4)
+
+**Konsistenz und Standards** bedeutet dass eine Benutzeroberfläche einheitlich gestaltet sein muss. Nutzer übertragen ihre Erfahrungen aus anderen Anwendungen auf neue Produkte und erwarten dass vertraute Elemente sich überall gleich verhalten. Wenn ein Button in einer Ansicht links platziert ist sollte er in einer anderen Ansicht nicht plötzlich rechts sein. Farben, Symbole, Layouts und Textstile sollen Konsistent eingesetzt werden damit der Nutzer nicht jedes Mal neu lernen muss wie etwas funktioniert.
 
 ## 5. [Fehlervermeidung](https://www.nngroup.com/articles/ten-usability-heuristics/#toc-5-error-prevention-5)
 
+**Fehlervermeidung** bedeutet dass eine gute Benutzeroberfläche Fehler verhindert bevor sie überhaupt passieren anstatt nur auf Fehler zu reagieren. Es gibt zwei Arten von Fehler. Unbewusste Fehler bei denen der Nutzer versehentlich eine falsche Aktion ausführt oder bewusste Fehler bei denen der Nutzer ein falsches Ziel verfolgt weil er die Situation falsch verstanden hat. Um Ausrutscher zu verhindern sollte das System hilfreiche Einschränkungen bieten die ungültige Eingaben ausschließen. Vorschläge während der Eingabe helfen dem Nutzer den richtigen Weg zu finden bevor er einen Fehler macht. Kurz gesagt soll das System so gestaltet sein dass es schwerer ist einen Fehler zu machen als es richtig zu machen.
+
 ## 6. [Anerkennung statt Erinnerung](https://www.nngroup.com/articles/ten-usability-heuristics/#toc-6-recognition-rather-than-recall-6)
+
+**Erkennung statt Erinnerung** bedeutet dass eine Benutzeroberfläche so gestaltet sein soll dass Nutzer Optionen erkennen können. Erkennen ist einfacher als Erinnern weil der Nutzer nur aus sichtbaren Optionen wählen muss anstatt Informationen selbst aus dem Gedächtnis zu holen. Ein Menü mit sichtbaren Optionen ist zum Beispiel viel einfacher zu bedienen als eine Kommandozeile bei der man sich jeden Befehl merken muss. Informationen und Funktionen sollen deshalb immer sichtbar und leicht zugänglich sein damit der Nutzer nicht nachdenken muss. Hinweise und Vorschläge helfen dem Nutzer die richtige Option zu erkennen.
 
 ## 7. [Flexibilität und Effizienz der Nutzung](https://www.nngroup.com/articles/ten-usability-heuristics/#toc-7-flexibility-and-efficiency-of-use-7)
 
+**Flexibilität und Effizienz** bedeutet dass eine Benutzeroberfläche sowohl für Anfänger als auch für erfahrene Nutzer gut funktionieren muss. Anfänger brauchen eine Schritt-für-Schritt-Anleitung, während erfahrene Nutzer schnellere Wege bevorzugen um dieselbe Aufgabe effizienter zu erledigen. Die Lösung sind Beschleuniger Optionen bereitzustellen. Das sind schnellere alternative Wege eine Aufgabe zu erledigen die neue Nutzer nicht stören aber erfahrene Nutzer deutlich schneller machen. Tastaturkürzel die neben Menüeinträgen angezeigt werden sind ein klassisches Beispiel. Außerdem soll das System Nutzern mehrere Wege anbieten um dasselbe Ziel zu erreichen damit jeder den Ansatz wählen kann der zu ihm passt.
+
 ## 8. [Ästhetisches und minimalistisches Design](https://www.nngroup.com/articles/ten-usability-heuristics/#toc-8-aesthetic-and-minimalist-design-8)
+
+**Ästhetisches und minimalistisches Design** bedeutet dass eine Benutzeroberfläche nur die Elemente enthalten soll die der Nutzer wirklich braucht um seine Aufgabe zu erledigen. Alles was keinen Nutzen hat lenkt ab und verdeckt die wichtigen Inhalte. Minimalistisches Design bedeutet hier, dass unnötiges zu reduzieren damit die relevanten Informationen klar erkennbar sind. Gleichzeitig spielt Ästhetik eine wichtige Rolle weil Nutzer innerhalb von Millisekunden einen ersten Eindruck von einer Oberfläche gewinnen. Ein ansprechendes Design wird oft automatisch als einfach und vertrauenswürdig wahrgenommen.
 
 ## 9. [Helfen Sie Nutzern, Fehler zu erkennen, zu diagnostizieren und zu beheben](https://www.nngroup.com/articles/ten-usability-heuristics/#toc-9-help-users-recognize-diagnose-and-recover-from-errors-9)
 
+**Hilfreiche Fehlermeldungen** bedeutet dass Fehler dem Nutzer verständlich vermittelt werden müssen damit er weiß was falsch gelaufen ist und wie er es beheben kann. Eine gute Fehlermeldung erscheint direkt neben dem Element das den Fehler verursacht hat damit der Nutzer sofort erkennt wo das Problem liegt. Die Sprache einer Fehlermeldung muss einfach und verständlich sein. Neben der Beschreibung des Problems soll die Fehlermeldung immer auch einen Hinweis geben wie der Fehler behoben werden kann. Fehlermeldungen sollen außerdem nicht zu früh erscheinen. Ein Fehler soll erst angezeigt werden wenn der Nutzer die Aktion abgeschlossen hat.
+
 ## 10. [Hilfe und Dokumentation](https://www.nngroup.com/articles/ten-usability-heuristics/#toc-10-help-and-documentation-10)
+
+**Hilfe und Dokumentation** bedeutet dass eine Benutzeroberfläche Nutzer aktiv unterstützen soll bevor Probleme auftreten. Es gibt zwei Arten von Hilfen. Die aktive Hilfe die dem Nutzer Informationen zeigt bevor er sie sucht oder eine Hilfe die dem Nutzer bei einem bestimmten Problem weiterhilft. Aktive Hilfe funktioniert am besten wenn sie genau dann erscheint wenn der Nutzer eine bestimmte Aufgabe ausführt und die Information gerade relevant ist. Aktive Hilfe soll außerdem immer leicht zu überspringen sein damit Nutzer die keine Hilfe brauchen nicht blockiert werden. Eine andere Hilfe in Form von FAQs oder Dokumentationen soll umfassend und detailliert sein, sodass Nutzer schnell die Information finden können.
