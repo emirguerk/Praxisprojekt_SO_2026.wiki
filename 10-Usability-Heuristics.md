@@ -6,6 +6,7 @@ Im folgendem werden 10 Prinzipien für Interaktionsdesign von Jakob Nielsen aufg
 
 ## 2. [Übereinstimmung zwischen System und realer Welt](https://www.nngroup.com/articles/ten-usability-heuristics/#toc-2-match-between-the-system-and-the-real-world-2)
 
+**Übereinstimmung zwischen System und realer Welt** bedeutet dass die Sprache, Begriffe und Elemente einer Benutzeroberfläche so gestaltet sein müssen dass der Nutzer sie sofort versteht ohne nachdenken müssen. Entwickler sollten niemals davon ausgehen dass ihr Verständnis von Begriffen mit der des Nutzers übereinstimmt. Fachbegriffe und technischer Begriffe sollten vermieden werden weil sie Nutzer verwirren und das Vertrauen in das Produkt verringern. Stattdessen sollten vertraute Wörter und Konzepte aus der realen Welt genutzt werden die der Nutzer bereits kennt. Wenn UI-Elemente realen Objekten ähneln, wie zum Beispiel ein Papierkorb für das Löschen, müssen Nutzer keine Erklärung lesen sondern verstehen die Funktion sofort.
 
 ## 3. [Benutzerkontrolle und Freiheit](https://www.nngroup.com/articles/ten-usability-heuristics/#toc-3-user-control-and-freedom-3)
 
