@@ -2,7 +2,11 @@ Im folgendem werden 10 Prinzipien für Interaktionsdesign von Jakob Nielsen aufg
 
 ## 1. Sichtbarkeit des Systemstatus
 
+**Sichtbarkeit des Systemstatus** bedeutet dass der Nutzer zu jedem Zeitpunkt wissen muss was das System gerade tut. Das System soll niemals schweigen. Jede Aktion des Nutzers soll eine sichtbare Reaktion auslösen. Das kann eine Farbänderung sein wenn ein Button geklickt wird, ein Ladebildschirm wenn ein Prozess länger dauert, oder eine kurze Erfolgsmeldung nach einer abgeschlossenen Aktion. Nur wenn der Nutzer den aktuellen Status kennt kann er einschätzen ob seine Aktion erfolgreich war und was er als nächstes machen möchte. Fehlendes Feedback führt dazu dass Nutzer unsicher werden und Aktionen mehrfach wiederholen oder das Vertrauen in das Produkt verlieren.
+
 ## 2. Übereinstimmung zwischen System und realer Welt
+
+
 
 ## 3. Benutzerkontrolle und Freiheit
 
