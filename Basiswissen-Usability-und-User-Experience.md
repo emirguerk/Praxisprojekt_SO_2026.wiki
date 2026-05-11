@@ -1,1 +1,1 @@
-TBD
+In folgendem werden Grundlagen für Usability und User Experience aufgeschrieben auf Basis der ISO‑9241. [Lektüre](https://content-select.com/de/portal/media/view/63fefb01-55dc-4381-873e-004bac1b0009?forceauth=1)
