@@ -40,6 +40,5 @@ Hello World UI:
 * Personas erstellen
 * UseCases entwicklen
 * Funktionale Anforderungen bestimmen
-* UX Konzept entwickeln
 
 ***
