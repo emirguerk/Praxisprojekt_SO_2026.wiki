@@ -34,9 +34,9 @@ Hello World UI:
 **Was wird als nächstes gemacht?**
 
 * 10 Usability Prinzipien analysieren
-* Webdesign analysieren
 * ISO Norm 9241 analysieren
 * Markanalyse
+* Stakeholder analyse
 * Personas erstellen
 * UseCases entwicklen
 * Funktionale Anforderungen bestimmen
