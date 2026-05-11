@@ -89,6 +89,7 @@ In dieser Phase werden die theoretischen und organisatorischen Grundlagen des Pr
 In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins Workflows und ein Konzept entwickelt.
 
 * [10 Usability Heuristics](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/10-Usability-Heuristics)
+* [Usability und User Experience](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Basiswissen-Usability-und-User-Experience)
 
 ### Meilenstein 3: POC UX zu Fragestellung 1
 
