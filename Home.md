@@ -145,7 +145,7 @@ In dieser Phase werden die gewonnenen Erkenntnisse und Ergebnisse des Projekts s
 
 * Usability Heuristics: [10 Usability Heuristics for User Interface Design](https://www.nngroup.com/articles/ten-usability-heuristics/)
 
-* Basiswissen Usability und User Experience: [Usability und User Experience](https://content-select.com/de/portal/media/view/63fefb01-55dc-4381-873e-004bac1b0009?forceauth=1)
+* Basiswissen Usability und User Experience: [Usability und User Experience](https://content-select.com/de/portal/media/view/63fefb01-55dc-4381-873e-004bac1b0009)
 
 * Webdesign: [Interfacedesign - Screendesign - Mobiles Webdesign](https://doi.org/10.1007/978-3-662-53918-7)
 
