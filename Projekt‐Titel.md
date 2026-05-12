@@ -23,3 +23,5 @@
 ## Finale Entscheidung
 
 **Finale Entscheidung:** Gestaltung der Benutzeroberfläche und Entwicklung eines Diagramm-Add-ins für Word Online unter Berücksichtigung des Nutzungskontextes und der technischen Grenzen der Office.js API
+
+**Nach Feedback Entscheidung:** Entwicklung eines Add-ins für die Erstellung von Diagrammen in Word Online durch Untersuchung des Nutzungskontextes und der technischen Möglichkeiten der Office.js API
