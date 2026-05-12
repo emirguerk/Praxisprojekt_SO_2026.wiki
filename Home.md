@@ -19,9 +19,21 @@ benötigen Nutzer Excel Kenntnisse obwohl sie eigentlich nur ein Dokument in Wor
 ***
 
 ## Zielsetzung
-Ziel dieses Projekts ist die Entwicklung eines einfachen Protottyps eines Add-ins für Word Online, mit dem Nutzer direkt in Word Online Diagramme aus ihren Daten erstellen und einfügen können, ohne einen umständlichen Umweg über Excel Online machen zu müssen. Das Add-in wird nicht im Microsoft Marketplace veröffentlicht, orientiert sich jedoch an den offiziellen Microsoft Richtlinien für Office Add-ins.
+Ziel dieses Projekts ist die Entwicklung eines einfachen Prototyps eines Add-ins für Word Online, mit dem Nutzer direkt in Word Online 
+Diagramme aus ihren Daten erstellen und einfügen können, ohne dafür den Umweg über Excel Online gehen zu müssen. Unter einem 
+einfachen Prototyp wird in dieser Arbeit, eine minimale Version des Add-ins gebaut, die ausschließlich die zentralen Funktionen bereitstellt, 
+die für die Untersuchung der Forschungsfragen notwendig sind. Dazu gehört ein verständlicher Workflow, sodass Nutzer Diagramme erstellen 
+und bearbeiten können. Der Prototyp soll ohne großen Aufwand lauffähig sein, da der Fokus auf die Beantwortung der Forschungsfragen liegt 
+und nicht auf der Entwicklung eines vollständigen Endproduktes. Aus diesem Grund wird der Prototyp auch nicht im Microsoft Marketplace 
+veröffentlicht, orientiert sich jedoch an den offiziellen Microsoft Richtlinien für Office Add-ins. Eine Veröffentlichung würde den Rahmen des 
+Projekts sprengen und würden keinen Mehrwert für die Beantwortung der Forschungsfragen liefern.
 
-Der Schwerpunkt dieser Arbeit umfasst zwei Bereiche. Zum einen soll untersucht werden was Nutzer von einer solchen Lösung erwarten und wie die Benutzeroberfläche gestaltet sein muss damit sie einfach bedienbar ist. Zum anderen soll geprüft werden was technisch mit der Office.js API möglich ist und wo ihre Grenzen liegen.
+Der Schwerpunkt dieser Arbeit umfasst zwei Bereiche. Zum einen soll untersucht werden, was Nutzer von einer solchen Lösung erwarten und 
+wie der gesamte Workflow gestaltet sein muss damit sie effizient und einfach bedienbar ist. Dabei wird nicht nur die Benutzeroberfläche 
+betrachtet, sondern der vollständige Ablauf, um ein Diagramm in Word Online zu erzeugen. Zum anderen soll geprüft werden was technisch 
+mit der Office.js API möglich ist und wo ihre Grenzen liegen und wie diese technischen Rahmenbedingungen die Nutzbarkeit des Prototyps 
+beeinflussen. In diesem Zusammenhang soll dokumentiert werden, wie die API-Beschränkungen den Prototypen betreffen und wie diese die 
+Benutzererfahrung einschränken. 
 
 ***
 
