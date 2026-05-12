@@ -114,38 +114,51 @@ In dieser Phase werden die theoretischen und organisatorischen Grundlagen des Pr
 * [Add‐In Grundgerüst aufbauen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Add%E2%80%90In-Grundger%C3%BCst)
 * [Rahmenwerk für ein Office Add‐in](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Rahmenwerk-f%C3%BCr-ein-Office-Add%E2%80%90in)
 
-### Meilenstein 2: UX Konzept aufstellen
+### Meilenstein 2: UX Grundlagen aufstellen
 
 **Deadline:** 17.05.2026
 
-In dieser Phase wird der Nutzungskontext analysiert und für die Benutzeroberfläche des Add-ins Workflows und ein Konzept entwickelt.
+In dieser Phase werden Grundlagen untersucht, um einen Nutzungskontext analysieren zu können. Außerdem werden Ist‑Szenarien geschrieben und es wird eine Markanalyse gemacht. Dieser Meilenstein soll am Ende als Basis für den kommenden Meilenstein dienen.
 
 * [10 Usability Heuristics](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/10-Usability-Heuristics)
 * [Usability und User Experience](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Basiswissen-Usability-und-User-Experience)
+* Marktanalyse
+* Ist-Szenarien
 
-### Meilenstein 3: POC UX zu Fragestellung 1
+### Meilenstein 3: UX Konzept mit Workflows definieren
 
-**Deadline:** 24.05.2026
+**Deadline:** 31.05.2026
 
-In dieser Phase wird die konzipierte Benutzeroberfläche prototypisch umgesetzt und im Hinblick auf die erste Forschungsfrage erprobt.
+In dieser Phase wird der Nutzungskontext im Hinblick auf die erste Forschungsfrage analysiert und daraus werden Workflows entwickelt.
 
-### Meilenstein 4: Technische Analyse Office.js
+* Stakeholderanalyse
+* Persona
+* Erfodernisse und Anforderungen
+* Workflows/UseCase entwicklen
 
-**Deadline:** 07.06.2026
-
-In dieser Phase werden die technischen Möglichkeiten und Grenzen der Office.js API systematisch untersucht und dokumentiert.
-
-### Meilenstein 5: POC zu Fragestellung 2
+### Meilenstein 4: Technische Analyse Office.js mit POCs
 
 **Deadline:** 14.06.2026
 
-In dieser Phase wird die technische Machbarkeit des Add-ins erprobt im Hinblick auf die zweite Forschungsfrage.
+In dieser Phase werden die technischen Möglichkeiten und Grenzen der Office.js‑API systematisch untersucht und dokumentiert. Auf Basis dieser Recherche sollen Proofs of Concept für die Workflows entstehen.
+
+* TBD
+
+### Meilenstein 5: UI-Design
+
+**Deadline:** 21.06.2026
+
+In dieser Phase wird die UI in Figma gebaut.
+
+* TBD
 
 ### Meilenstein 6: Implementierung
 
 **Deadline:** 05.07.2026
 
 In dieser Phase wird das Add-in vollständig entwickelt und umgesetzt.
+
+* TBD
 
 ### Meilenstein 7: Abschlussvortrag
 
