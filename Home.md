@@ -19,6 +19,7 @@ benötigen Nutzer Excel Kenntnisse obwohl sie eigentlich nur ein Dokument in Wor
 ***
 
 ## Zielsetzung
+
 Ziel dieses Projekts ist die Entwicklung eines einfachen Prototyps eines Add-ins für Word Online, mit dem Nutzer direkt in Word Online 
 Diagramme aus ihren Daten erstellen und einfügen können, ohne dafür den Umweg über Excel Online gehen zu müssen. Unter einem 
 einfachen Prototyp wird in dieser Arbeit, eine minimale Version des Add-ins gebaut, die ausschließlich die zentralen Funktionen bereitstellt, 
@@ -39,15 +40,26 @@ Benutzererfahrung einschränken.
 
 ## Forschungsfragen
 
-* Wie kann die Benutzeroberfläche eines Word Online Add-ins gestaltet werden, um die Erstellung von Diagrammen aus tabellarischen Daten effizient und nachvollziehbar zu gestalten?
+* Wie kann der gesamte Workflow eines Word‑Online‑Add‑ins zur Erstellung von Diagrammen aus tabellarischen Daten gestaltet werden, damit der Prototyp für Nutzer einfach bedienbar ist?
 
 * Welche technischen Möglichkeiten und Grenzen bietet die Office.js API für die Entwicklung eines Diagramm-Add-ins in Word Online, und wie beeinflussen diese die Nutzbarkeit der Anwendung?
 
 ***
 
+## Motivation
+
+Die Entwicklung mit der Office API ist spannend, da es sich nicht um eine gewöhnliche Webanwendung handelt, sondern um ein Produkt das 
+direkt mit einer bestehenden Word Online Anwendung interagiert und kommuniziert. Diese Art der Entwicklung ist etwas Einzigartiges.
+ 
+Die Entwicklung eines Office Add-in ist die erste Erfahrung. Das Projekt soll als Herausforderung dienen, um Entwicklungserfahrung zu 
+erweitern und neue Technologien kennenzulernen. Die Erfahrung als Medieninformatiker soll dabei helfen, technische und digitale Lösungen 
+zu entwickeln und diese mit dem Nutzerkontext zu verbinden.
+
+***
+
 ## Relevanz und Praxisbezug
 
-Die fehlende Diagrammfunktion betrifft Millionen von Nutzern die täglich mit Word Online arbeiten. Da kein Add-in im Microsoft Marketplace aktuell nicht existiert, besteht eine Marktlücke die bisher nicht adressiert wurde. Diese Arbeit löst damit ein Problem das viele Nutzer von Word Online täglich betrifft.
+Die fehlende Diagrammfunktion betrifft Millionen von Nutzern die täglich mit Word Online arbeiten. Da kein Add-in im Microsoft Marketplace aktuell  existiert, besteht eine Marktlücke die bisher nicht adressiert wurde. Diese Arbeit löst damit ein Problem das viele Nutzer von Word Online täglich betrifft.
 
 Der Praxisbezug dieser Arbeit ist ein funktionierendes Add-in das direkt in Word Online eingesetzt werden kann. Die Arbeit richtet sich an alle Nutzer die Word Online als Arbeitsumgebung nutzen und dabei auf Diagramme angewiesen sind. Dazu gehören Büromitarbeiter die Berichte erstellen oder Studierende die wissenschaftliche Arbeiten verfassen oder Projektmanager die regelmäßig Daten in Dokumenten visualisieren.
 
