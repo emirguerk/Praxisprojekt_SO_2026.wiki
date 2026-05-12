@@ -71,7 +71,7 @@ Das Projekt wird nutzerzentriert durchgeführt und gliedert sich in folgende Pha
 
 * **Planung und Grundlagen erarbeiten:** Zu Beginn werden die organisatorischen Grundlagen erarbeitet. Dazu gehören die Auseinandersetzung mit dem Thema, die Recherche relevanter Quellen sowie die Erstellung eines strukturierten Zeitplans.
 
-* **Nutzungskontext analysieren und UX Konzept entwickeln:** In dieser Phase wird untersucht wer das Add-in nutzt und welche Anforderungen sich daraus ergeben. Auf Basis des Nutzungskontextes wird ein Konzept für die Benutzeroberfläche entwickelt.
+* **Nutzungskontext analysieren und UX Konzept mit Workflows entwickeln:** In dieser Phase wird untersucht wer das Add-in nutzt und welche Anforderungen sich daraus ergeben. Auf Basis des Nutzungskontextes wird ein Konzept mit Workflows für die Benutzeroberfläche entwickelt. 
 
 * **Prototypische Umsetzung der Benutzeroberfläche erproben:** Das entwickelte UX Konzept wird prototypisch umgesetzt und im Hinblick auf die erste Forschungsfrage erprobt.
 
@@ -85,7 +85,7 @@ Das Projekt wird nutzerzentriert durchgeführt und gliedert sich in folgende Pha
 
 ## Erwartete Ergebnisse
 
-* Dokumentierter Nutzungskontext als Grundlage für die Gestaltungsentscheidungen
+* Dokumentierter Nutzungskontext als Grundlage für die Gestaltungsentscheidungen und Workflows
 
 * Dokumentierte Gestaltungsentscheidungen und Interaktionskonzepte
 
