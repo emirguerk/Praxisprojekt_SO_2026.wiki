@@ -50,3 +50,25 @@ Ein Ist-Szenario beschreibt, wie ein Benutzer eine Aufgabe heute  mit dem aktuel
 ## Persona
 
 Persona sind eine Methode, um Benutzer während der Entwicklung vorstellbar zu machen. Für jede Benutzergruppe wird in der Regel eine Persona erstellt.
+
+## Nutzungsanforderung
+
+Es gibt zwei Arten von Nutzungsanforderungen:
+
+* Qualitative Nutzungsanforderungen 
+* Quantitative Nutzungsanforderungen
+
+### Qualitative Nutzungsanforderungen
+
+Qualitative Nutzungsanforderungen geben Informationen darüber, was die Benutzer während einer Aktion einer Aufgabe mit dem System erkennen, auswählen oder eingeben können müssen.
+
+### Quantitative Nutzungsanforderung
+
+Eine Quantitative Nutzungsanforderung beschreibt wie gut ein System funktionieren muss damit der Nutzer seine Aufgabe erfolgreich erledigen kann.
+
+## Erfordernis
+
+Erfordernisse sind als eine Unterstützung da, um für den Nutzungskontext Anforderungen ermitteln zu können. Erfordernisse lassen sich in zwei Arten  formulieren:
+
+* Die (Benutzergruppe) muss (Ressource) verfügbar haben, um (Entscheidung treffen) oder (Handlung ausführen) zu können.
+* Die (Benutzergruppe) muss (Information) wissen, um (Entscheidung treffen) oder (Handlung ausführen) zu können.
