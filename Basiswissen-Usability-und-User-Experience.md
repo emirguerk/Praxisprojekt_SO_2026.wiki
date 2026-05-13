@@ -70,5 +70,5 @@ Eine Quantitative Nutzungsanforderung beschreibt wie gut ein System funktioniere
 
 Erfordernisse sind als eine Unterstützung da, um für den Nutzungskontext Anforderungen ermitteln zu können. Erfordernisse lassen sich in zwei Arten  formulieren:
 
-* Die (Benutzergruppe) muss (Ressource) verfügbar haben, um (Entscheidung treffen) oder (Handlung ausführen) zu können.
-* Die (Benutzergruppe) muss (Information) wissen, um (Entscheidung treffen) oder (Handlung ausführen) zu können.
+* Die _**(Benutzergruppe)**_ muss _**(Ressource)**_ verfügbar haben, um _**(Entscheidung treffen)**_ oder _**(Handlung ausführen)**_ zu können.
+* Die _**(Benutzergruppe)**_ muss _**(Information)**_ wissen, um _**(Entscheidung treffen)**_ oder _**(Handlung ausführen)**_ zu können.
