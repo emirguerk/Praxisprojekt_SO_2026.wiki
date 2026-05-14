@@ -14,9 +14,7 @@ Um den Workflow und die Benutzeroberfläche des Add-ins sinnvoll gestalten zu k�
 **Dateneingabe:**
 
 * Wie gibt der Nutzer seine Daten ein?
-* Wie ist die Tabelle aufgebaut?
 * Was passiert wenn der Nutzer falsche Daten eingibt?
-* Kann der Nutzer Daten nachträglich ändern? Wenn ja, wie?
 
 **Vorschau und Anpassung:**
 
@@ -27,7 +25,6 @@ Um den Workflow und die Benutzeroberfläche des Add-ins sinnvoll gestalten zu k�
 
 * Wie fügt der Nutzer das fertige Diagramm ein?
 * Gibt es ein Feedback nach dem Einfügen?
-* Wie sieht das eingefügte Diagramm aus?
 
 **Gesamter Workflow:**
 
@@ -56,8 +53,26 @@ Der erste Weg ist das direkte Erstellen eines neuen Diagramms über das Einfüge
 <img width="481" height="284" alt="{F3A943B4-0BB1-45A5-A06A-2C61E3264B26}" src="https://github.com/user-attachments/assets/f2f104bb-7a2e-4f36-a7a6-d6585a03e11c" />
 <img width="174" height="369" alt="{5FDBA3F3-4527-4BE5-BECA-8DADD176CE8F}" src="https://github.com/user-attachments/assets/2db3097c-3d2d-499c-a537-8eacd0f94f35" />
 
-
 Der zweite Weg ist das Einfügen eines bestehenden Diagramms aus Google Sheets. Dabei öffnet sich ein erstes Pop-up das alle vorhandenen Google Sheets Dateien auflistet werden ohne Vorschau. Der Nutzer muss blind eine Datei auswählen woraufhin sich ein zweites Pop-up öffnet das die in dieser Datei enthaltenen Diagramme mit einer kleinen Vorschau anzeigt werden. Entspricht keines der Diagramme den Erwartungen des Nutzers muss er zurückgehen und eine andere Datei auswählen und den Prozess wiederholen.
+
+### Kann der Nutzer den Diagrammtyp nachträglich wechseln?
+
+<img width="248" height="108" alt="{4804E242-2609-4AF2-AEB5-B183308020F8}" src="https://github.com/user-attachments/assets/a174365b-d956-4cfd-8466-09cbebf9807b" />
+
+Ein nachträglicher Wechsel des Diagrammtyps ist in Google Docs nicht direkt möglich. Der Nutzer muss zunächst das Diagramm in Google Sheets öffnen, dort den Diagrammtyp ändern und anschließend die Verknüpfung in Google Docs aktualisieren um die Änderung zu übernehmen.
+
+### Wie gibt der Nutzer seine Daten ein?
+
+<img width="231" height="88" alt="image" src="https://github.com/user-attachments/assets/3460138a-c1d6-4250-8beb-4918b82f0bed" />
+
+Die Dateneingabe erfolgt über eine einfache Tabelle mit Spalten und Reihen. Um ein Diagramm zu erstellen reicht bereits eine einzelne Spalte oder Reihe mit Werten aus.
+
+### Was passiert wenn der Nutzer falsche Daten eingibt?
+
+<img width="352" height="292" alt="image" src="https://github.com/user-attachments/assets/5cd5466c-e0a0-4c63-9ce8-46355a4b3962" />
+<img width="273" height="259" alt="{A6977A95-BB93-4A35-8830-E716B6D05118}" src="https://github.com/user-attachments/assets/30addbf3-110f-43ea-88b7-c03d4fd42e8b" />
+
+Gibt der Nutzer fehlerhafte oder ungültige Daten ein erscheint keine Fehlermeldung. Die betroffenen Daten werden im Diagramm ignoriert und nicht angezeigt. Der Nutzer erhält kein Feedback darüber was falsch ist.
 
 ***
 
