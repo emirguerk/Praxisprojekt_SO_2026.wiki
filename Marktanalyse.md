@@ -114,6 +114,67 @@ Nach dem Einfügen eines bestehenden Diagramms erscheint kein Feedback. Das Diag
 
 Was ist Datawrapper: [siehe Link](https://www.datawrapper.de/)
 
+### Wie startet der Nutzer den Prozess der Diagrammerstellung?
+
+<img width="140" height="129" alt="{F696B163-7AA8-487C-9D26-12D931463D52}" src="https://github.com/user-attachments/assets/225b7b1b-3bec-4261-a50c-41ab581e0084" />
+
+Über eine Navigationsleiste kann man ganz einfach ein neues Diagramm erzeugen.
+
+### Wie wählt der Nutzer den Diagrammtyp aus?
+
+<img width="475" height="259" alt="{D31CAFFA-D2B0-476E-964B-FBDCCB5A9DE1}" src="https://github.com/user-attachments/assets/37c731fa-c735-44a3-a65e-87440e6cc6c6" />
+
+Nachdem der Benutzer Daten in eine Tabelle eingetragen hat, kann im 3. Schritt das Diagramm angepasst werden. Dazu gehört auch, dass man ein Diagramm Typ auswählen kann.
+
+
+### Kann der Nutzer den Diagrammtyp nachträglich wechseln?
+
+<img width="424" height="445" alt="{DE902B79-20C3-4EE7-90A7-79BBF1B825E8}" src="https://github.com/user-attachments/assets/ce16991c-08a7-4fc6-9bf0-5f51f8b04762" />
+
+Ein nachträglicher Wechsel des Diagrammtyps ist nach dem Export nicht möglich. Möchte der Nutzer Änderungen vornehmen muss er das Diagramm erneut in Datawrapper öffnen, dort anpassen und anschließend wieder herunterladen oder neu einbinden. Es gibt keine direkte Möglichkeit ein bereits exportiertes oder eingebettetes Diagramm nachträglich zu bearbeiten.
+
+### Wie gibt der Nutzer seine Daten ein?
+
+<img width="581" height="260" alt="{49179E7A-9ADF-41A7-9334-10EE988366F9}" src="https://github.com/user-attachments/assets/e457e7a2-1724-4aa1-ad71-51ea0dff6da0" />
+
+Die Dateneingabe erfolgt über eine einfache Tabelle mit Spalten und Reihen. Um ein Diagramm zu erstellen reicht bereits eine einzelne Spalte oder Reihe mit Werten aus.
+
+### Was passiert wenn der Nutzer falsche Daten eingibt?
+
+<img width="126" height="369" alt="{588780AF-6265-4DB6-803A-5D9FC51DDBEA}" src="https://github.com/user-attachments/assets/92a0bde8-d2d2-419c-b239-d5786bc6bf17" />
+<img width="463" height="331" alt="{9ADD70AB-1348-41C9-99CB-2F477AC341EB}" src="https://github.com/user-attachments/assets/248f93fa-b50e-4921-b081-3b10b073c44c" />
+
+Datawrapper zeigt eine kurze Warnung dass bestimmte Daten nicht gelesen werden können. Geht der Nutzer jedoch zum nächsten Schritt weiter wird die betroffene Spalte einfach nicht im Diagramm angezeigt ohne weitere Fehlermeldung.
+
+### Gibt es eine Vorschau des fertigen Diagramms bevor es übernommen wird?
+
+Ja, es wird das Diagramm im 3.Schritt angezeigt und man kann es in bearbeiten.
+
+### Kann der Nutzer Farben, Beschriftungen oder Größe anpassen?
+
+<img width="393" height="482" alt="{6A4D508F-9E12-4BBB-9794-BE6AF4B42BF1}" src="https://github.com/user-attachments/assets/b80433f4-e4b5-486f-81ef-348db06314de" />
+
+Es werden viele Anpassungsmöglichkeiten für Diagramme angeboten. Der Nutzer kann Farben, Schriftarten, Schriftgrößen, Formatierungen und weitere Eigenschaften des Diagramms anpassen.
+
+### Wie fügt der Nutzer das fertige Diagramm ein? Gibt es ein Feedback nach dem Einfügen?
+
+Es existiert kein Einfügen. Man ladet das Diagramm herunter und fügt es in eine Webseite ein.
+
+### Was ist Positiv aufgefallen?
+
+* Der Einstieg ist sehr einfach und erfolgt über die Navigationsleiste.
+* Die Dateneingabe über eine einfache Tabelle ist vertraut.
+* Der Prozess ist klar in Schritte gegliedert was den Workflow nachvollziehbar macht
+* Es gibt eine Vorschau des Diagramms im dritten Schritt die dem Nutzer zeigt wie das Ergebnis aussieht bevor es exportiert wird
+* Umfangreiche Anpassungsmöglichkeiten für Farben, Schriftarten und Formatierungen geben dem Nutzer viel Kontrolle
+
+### Was ist negativ aufgefallen?
+
+* Datawrapper ist kein Add-in und kann nicht direkt in Word Online integriert werden. Es ist nur für Powerpoint verfügbar. [Beweis](https://marketplace.microsoft.com/de-de/search/products?page=1&search=Datawrapper)
+* Nach dem Export gibt es keine Möglichkeit das Diagramm nachträglich zu bearbeiten ohne den gesamten Prozess zu wiederholen
+* Falsche Dateneingaben werden nur kurz angezeigt. Geht der Nutzer weiter erhält er keine weitere Fehlermeldung
+* Es gibt keine direkte Einfüge Funktion in ein Word Online Dokument. Der Nutzer muss das Diagramm herunterladen und manuell einfügen
+
 ***
 
 ## Flourish
