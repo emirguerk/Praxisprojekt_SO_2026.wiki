@@ -93,6 +93,21 @@ Der Nutzer wählt ein Diagramm aus Google Sheets aus und klickt auf Einfügen. D
 
 Nach dem Einfügen eines bestehenden Diagramms erscheint kein Feedback. Das Diagramm wird in das Dokument eingefügt. Wird jedoch ein neues Diagramm mit Zufallswerten erstellt erscheint unten links kurz ein Pop-up mit einem Link zur zugehörigen Google Sheets Datei wo der Nutzer die Daten bearbeiten kann.
 
+### Was ist positiv aufgefallen?
+
+* Die Dateneingabe erfolgt über eine einfache Tabelle die für die meisten Nutzer vertraut sind.
+* Es reicht bereits eine einzelne Spalte oder Reihe um ein Diagramm zu erstellen.
+* Die umfangreichen Anpassungsmöglichkeiten für Farben, Schriftarten und Formatierungen geben dem Nutzer viel Kontrolle über das Endergebnis
+* Die kleine Vorschau beim Einfügen eines bestehenden Diagramms hilft dem Nutzer das richtige Diagramm zu identifizieren
+
+### Was ist negativ aufgefallen?
+
+* Der Prozess setzt voraus dass der Nutzer Google Sheets kennt und versteht.
+* Beim Einfügen eines bestehenden Diagramms gibt es keine Vorschau des Dateiinhalts. Der Nutzer muss zuerst eine Datei auswählen um Vorschau zu erhalten
+* Fehlerhafte Dateneingaben werden ignoriert ohne Fehlermeldung. Der Nutzer weiß nicht warum Daten fehlen
+* Ein nachträglicher Wechsel des Diagrammtyps erfordert einen Wechsel zwischen Google Sheets und dann über eine Verknüpfung in Google Docs.
+* Nach dem Einfügen eines bestehenden Diagramms gibt es kein Feedback
+
 ***
 
 ## Datawrapper
