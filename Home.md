@@ -122,7 +122,7 @@ In dieser Phase werden Grundlagen untersucht, um einen Nutzungskontext analysier
 
 * [10 Usability Heuristics](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/10-Usability-Heuristics)
 * [Usability und User Experience](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Basiswissen-Usability-und-User-Experience)
-* Marktanalyse
+* [Marktanalyse](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Marktanalyse)
 * Ist-Szenarien
 
 ### Meilenstein 3: UX Konzept mit Workflows definieren
