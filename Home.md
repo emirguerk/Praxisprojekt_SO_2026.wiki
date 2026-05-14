@@ -200,4 +200,4 @@ In dieser Phase werden die gewonnenen Erkenntnisse und Ergebnisse des Projekts s
 
   * [Datawrapper](https://www.datawrapper.de/)
 
-  * [Flourish](https://flourish.studio/)
+  * [Mermaid](https://marketplace.microsoft.com/en-us/product/office/WA200006214?tab=Overview)
