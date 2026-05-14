@@ -31,7 +31,7 @@ Um den Workflow und die Benutzeroberfl√§che des Add-ins sinnvoll gestalten zu k√
 * Was ist Positiv aufgefallen?
 * Was ist Negative aufgefallen?
 
-Untersucht werden die folgenden Tools: **Google Docs, Datawrapper und Flourish**.
+Untersucht werden die folgenden Tools: **Google Docs, Datawrapper und Mermaid**.
 
 ***
 
