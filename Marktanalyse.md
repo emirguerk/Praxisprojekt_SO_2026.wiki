@@ -179,7 +179,7 @@ Es existiert kein Einfügen. Man ladet das Diagramm herunter und fügt es in ein
 
 ## Mermaid
 
-Was ist Mermaid: [siehe Link]([Mermaid](https://marketplace.microsoft.com/en-us/product/office/WA200006214?tab=Overview)
+Was ist Mermaid: [siehe Link](https://marketplace.microsoft.com/en-us/product/office/WA200006214?tab=Overview)
 
 ### Wie startet der Nutzer den Prozess der Diagrammerstellung?
 
