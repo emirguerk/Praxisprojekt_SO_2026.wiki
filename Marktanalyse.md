@@ -177,6 +177,63 @@ Es existiert kein Einfügen. Man ladet das Diagramm herunter und fügt es in ein
 
 ***
 
-## Flourish
+## Mermaid
 
-Was ist Flourish: [siehe Link](https://flourish.studio/)
+Was ist Mermaid: [siehe Link]([Mermaid](https://marketplace.microsoft.com/en-us/product/office/WA200006214?tab=Overview)
+
+### Wie startet der Nutzer den Prozess der Diagrammerstellung?
+
+<img width="721" height="104" alt="image" src="https://github.com/user-attachments/assets/d61191df-1ff5-4925-b21f-7011833950a1" />
+<img width="255" height="520" alt="{8E4C25D1-1F16-4105-AB52-0610D89CC76D}" src="https://github.com/user-attachments/assets/ad8a0a4c-83bf-4feb-bf94-d05a14d8d5d3" />
+
+Im Word Online Einfügen Menü findet man das Add-in um eine Diagramm einzufügen. Dort kann mna eine neues Diagramm in Mermaid erstellen und in sein Dokument einfügen.
+
+### Wie wählt der Nutzer den Diagrammtyp aus? Kann der Nutzer den Diagrammtyp nachträglich wechseln?
+
+<img width="342" height="202" alt="image" src="https://github.com/user-attachments/assets/2b738cf8-d111-4dc7-a529-73f16f3b885f" />
+
+In Mermaid erfolgt die Auswahl des Diagrammtyps nicht über eine Benutzeroberfläche sondern über einen Code Editor. Der Nutzer schreibt direkt im Code welchen Diagrammtyp er benötigt. Das setzt voraus dass der Nutzer die Mermaid Syntax kennt und versteht. Der Nutzer kann den Diagrammtyp nachträglich ändern indem er den Code im Editor anpasst. Über eine Benutzerschnittstelle "Update all diagrams" des Add-ins werden die Änderungen dann auf alle Diagramme angewendet.
+
+### Wie gibt der Nutzer seine Daten ein? Was passiert wenn der Nutzer falsche Daten eingibt?
+
+<img width="538" height="341" alt="{7DEBDC1F-2365-4527-806C-BAE63E2A82D1}" src="https://github.com/user-attachments/assets/779cafa0-03d8-4ae0-ba18-3cf8d50bd33d" />
+
+Die Dateneingabe erfolgt ausschließlich über den Code Editor. Der Nutzer muss die Werte direkt im Code anpassen. Bei fehlerhaften Eingaben erscheint ein Syntax Fehler im Editor. Das Diagramm kann in diesem Fall nicht eingefügt werden bis der Fehler behoben wurde.
+
+### Gibt es eine Vorschau des fertigen Diagramms bevor es übernommen wird?
+
+<img width="551" height="345" alt="{A6425BB8-A4F9-4F83-9209-9A88BD42FC27}" src="https://github.com/user-attachments/assets/920c627a-b029-4b8b-856a-9c25a6ddf563" />
+
+Neben den Code Editor wird in Echt-Zeit eine Vorschau erstellet.
+
+### Kann der Nutzer Farben, Beschriftungen oder Größe anpassen?
+
+Ja, Anpassungen sind möglich aber ausschließlich über die Mermaid Syntax im Code Editor. Um ein Diagramms zu bearbeiten muss die Mermaid Styling Syntax direkt im Code eingebunden werden. Das bedeutet der Nutzer muss Styling Klassen kennen und korrekt anwenden um Farben, Schriftgrößen oder Beschriftungen anzupassen.
+
+### Wie fügt der Nutzer das fertige Diagramm ein?
+
+<img width="165" height="88" alt="{E583FC16-2EF2-46CA-85BB-FBDAEC28867C}" src="https://github.com/user-attachments/assets/fee851e8-6b32-4f89-a383-d680015d6620" />
+<img width="253" height="468" alt="{18F9845F-AF1F-4AAC-9023-7EA0C3585FA5}" src="https://github.com/user-attachments/assets/9e5e04cf-5903-4523-ab80-92efb226beab" />
+
+Der Nutzer hat zwei Möglichkeiten ein Diagramm einzufügen. Entweder öffnet er ein bereits bestehendes Mermaid Diagramm und fügt es in das Dokument ein oder er wählt ein Diagramm direkt in Mermaid aus und fügt es als Bild in Word Online ein.
+
+### Gibt es ein Feedback nach dem Einfügen?
+
+<img width="253" height="511" alt="{E9976BA4-6D35-42D2-8178-DF052F389A01}" src="https://github.com/user-attachments/assets/b76249c1-32f5-46b3-933d-9ed0536ef34b" />
+<img width="252" height="487" alt="{1F11D18C-E59F-4CCF-A105-63D0B9FF0EFB}" src="https://github.com/user-attachments/assets/04679832-b3c8-4609-b7da-f0849e6e4bd6" />
+
+Man bekommt im Add-in einen Ladeindikator während das Diagramm als Bild eingefügt wird.
+
+### Was ist Positiv aufgefallen?
+
+* Das Add-in ist direkt über das Word Online Einfügen Menü zugänglich
+* Eine Echtzeit-Vorschau neben dem Code Editor gibt dem Nutzer sofortiges Feedback über das Ergebnis
+* Nachträgliche Änderungen am Diagrammtyp sind möglich indem der Code angepasst wird
+* Ein Ladeindikator beim Einfügen informiert den Nutzer dass der Prozess läuft
+
+### Was ist Negative aufgefallen?
+
+* Die gesamte Bedienung basiert auf Code. Ohne Kenntnisse der Mermaid Syntax kann der Nutzer weder ein Diagramm erstellen noch anpassen
+* Es gibt keine grafische Benutzeroberfläche für die Dateneingabe oder Diagrammauswahl
+* Anpassungen von Farben, Schriftgrößen und Beschriftungen erfordern zusätzliche Syntax Kenntnisse
+* Fehlerhafte Eingaben führen zu Syntax Fehlern die für unerfahrene Nutzer schwer verständlich sein könnten
