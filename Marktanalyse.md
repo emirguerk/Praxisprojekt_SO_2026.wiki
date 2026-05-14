@@ -28,7 +28,6 @@ Um den Workflow und die Benutzeroberfläche des Add-ins sinnvoll gestalten zu k�
 
 **Gesamter Workflow:**
 
-* Wie viele Klicks braucht der Nutzer insgesamt von Anfang bis zum einfügen eines Diagramms?
 * Was ist Positiv aufgefallen?
 * Was ist Negative aufgefallen?
 
@@ -73,6 +72,26 @@ Die Dateneingabe erfolgt über eine einfache Tabelle mit Spalten und Reihen. Um 
 <img width="273" height="259" alt="{A6977A95-BB93-4A35-8830-E716B6D05118}" src="https://github.com/user-attachments/assets/30addbf3-110f-43ea-88b7-c03d4fd42e8b" />
 
 Gibt der Nutzer fehlerhafte oder ungültige Daten ein erscheint keine Fehlermeldung. Die betroffenen Daten werden im Diagramm ignoriert und nicht angezeigt. Der Nutzer erhält kein Feedback darüber was falsch ist.
+
+### Gibt es eine Vorschau des fertigen Diagramms bevor es übernommen wird?
+
+Nein, es wird lediglich das Diagramm eingefügt und man kann es in Echt-Zeit auf Google Sheets bearbeiten.
+
+### Kann der Nutzer Farben, Beschriftungen oder Größe anpassen?
+
+<img width="225" height="438" alt="{F9C476C0-A2F7-4574-9826-7060B15C74C1}" src="https://github.com/user-attachments/assets/d7ab090d-1b6f-4a4b-8f2a-bf56beaa1378" />
+
+Es werden viele Anpassungsmöglichkeiten für Diagramme angeboten. Der Nutzer kann Farben, Schriftarten, Schriftgrößen, Formatierungen und weitere Eigenschaften des Diagramms anpassen. Die Anpassungen werden direkt in Google Sheets vorgenommen und über die Verknüpfung in Google Docs übernommen.
+
+### Wie fügt der Nutzer das fertige Diagramm ein?
+
+Der Nutzer wählt ein Diagramm aus Google Sheets aus und klickt auf Einfügen. Das Diagramm wird dann als Bild in das Google Docs Dokument eingefügt.
+
+### Gibt es ein Feedback nach dem Einfügen?
+
+<img width="315" height="45" alt="{1BDEE751-BF19-4E51-B060-32DBA96C5F9C}" src="https://github.com/user-attachments/assets/d37a51fa-52b3-4a25-aacb-174cd0d83f04" />
+
+Nach dem Einfügen eines bestehenden Diagramms erscheint kein Feedback. Das Diagramm wird in das Dokument eingefügt. Wird jedoch ein neues Diagramm mit Zufallswerten erstellt erscheint unten links kurz ein Pop-up mit einem Link zur zugehörigen Google Sheets Datei wo der Nutzer die Daten bearbeiten kann.
 
 ***
 
