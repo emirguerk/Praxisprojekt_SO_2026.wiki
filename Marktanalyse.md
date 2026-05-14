@@ -32,6 +32,8 @@ Um den Workflow und die Benutzeroberfläche des Add-ins sinnvoll gestalten zu k�
 **Gesamter Workflow:**
 
 * Wie viele Klicks braucht der Nutzer insgesamt von Anfang bis zum einfügen eines Diagramms?
+* Was ist Positiv aufgefallen?
+* Was ist Negative aufgefallen?
 
 Untersucht werden die folgenden Tools: **Google Docs, Datawrapper und Flourish**.
 
