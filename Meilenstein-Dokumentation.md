@@ -23,7 +23,13 @@
 
 **Bilddokumentation?**
 
-* keine UI Änderungen
+Ribbon:
+
+<img width="498" height="114" alt="{91D2D771-B81C-4838-B347-96D9C8881B86}" src="https://github.com/user-attachments/assets/4932c9c4-8f87-48ae-9275-4c3db9c0885f" />
+
+Hello World UI:
+
+<img width="393" height="540" alt="{67B242EB-5063-4565-BD8B-8671090DD466}" src="https://github.com/user-attachments/assets/3309dfe3-9890-4a01-a5fd-f5753501060e" />
 
 **Was wird als nächstes gemacht?**
 
@@ -60,13 +66,7 @@
 
 **Bilddokumentation?**
 
-Ribbon:
-
-<img width="498" height="114" alt="{91D2D771-B81C-4838-B347-96D9C8881B86}" src="https://github.com/user-attachments/assets/4932c9c4-8f87-48ae-9275-4c3db9c0885f" />
-
-Hello World UI:
-
-<img width="393" height="540" alt="{67B242EB-5063-4565-BD8B-8671090DD466}" src="https://github.com/user-attachments/assets/3309dfe3-9890-4a01-a5fd-f5753501060e" />
+* keine UI Änderungen
 
 **Was wird als nächstes gemacht?**
 
