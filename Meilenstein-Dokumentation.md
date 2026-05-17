@@ -1,4 +1,4 @@
-Videodokumentation: https://th-koeln.sciebo.de/s/LcLBNFeDgPQxeMG 
+**Videodokumentation:** [Sciebo-Link](https://th-koeln.sciebo.de/s/LcLBNFeDgPQxeMG)
 
 ### Meilenstein 1: Planung und Zeitplan festlegen
 
