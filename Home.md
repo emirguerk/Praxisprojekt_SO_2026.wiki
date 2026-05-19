@@ -131,7 +131,7 @@ In dieser Phase werden Grundlagen untersucht, um einen Nutzungskontext analysier
 
 In dieser Phase wird der Nutzungskontext im Hinblick auf die erste Forschungsfrage analysiert und daraus werden Workflows entwickelt.
 
-* Stakeholderanalyse
+* [Stakeholderanalyse](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Stakeholderanalyse)
 * Persona
 * Erfodernisse und Anforderungen
 * Workflows/UseCase entwicklen
