@@ -1,1 +1,6 @@
-TBD
+| **Stakeholder** | **Beschreibung** | **Beispiele** | **Interessen** |
+|-----------------|------------------|---------------|----------------|
+| Primäre Benutzer | Jeder der das Add-in direkt nutzt um Diagramme in Word Online zu erstellen und einzufügen | Büromitarbeiter, Studierende oder Projektmanager | <ul><li>wenige Klicks um ein Diagramm einzufügen</li><li>Diagramme schnell aktualisieren können</li><li>Fehlermeldungen wenn etwas nicht funktioniert</li><li>Diagramm Anpassungsmöglichkeiten</li><li>Vorschau des Diagramms vor dem Einfügen</li><li>Gute Bildqualität</li></ul> |
+| Sekundäre Benutzer | Jeder der ein Add-in weiterentwickeln und anpassen möchte führt unterstützende Aufgaben aus | Entwickler | <ul><li>Sauberer und verständlicher Code</li><li>Ein Möglichkeit das Add-in lokal weiterzuentwickeln</li><li>README mit Installationsanleitung</li></ul> |
+| Indirekte Benutzer | Personen die das fertige Word Online Dokument mit den eingefügten Diagrammen lesen ohne das Add-in selbst zu benutzen | Kunden  oder Freunde | <ul><li>Diagramme sind einfach und verständlich dargestellt</li><li>Beschriftungen und Achsen sind gut lesbar</li><li>Gute Bildqualität</li></ul>|
+| Microsoft | Richtlinien und technischen Entscheidungen von Microsoft beeinflussen direkt was das Add-in kann und nicht kann | Microsoft 365 Online Add-in | <ul><li>Das Add-in hält sich an die offiziellen Richtlinien und Zertifizierungsanforderungen</li><li>HTTPS ist gewährleistet</li></ul> |
