@@ -133,7 +133,7 @@ In dieser Phase wird der Nutzungskontext im Hinblick auf die erste Forschungsfra
 
 * [Stakeholderanalyse](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Stakeholderanalyse)
 * [Persona](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Persona)
-* Erfodernisse und Anforderungen
+* [Erfodernisse und Anforderungen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Erfodernisse-und-Anforderungen)
 * Workflows/UseCase entwicklen
 
 ### Meilenstein 4: Technische Analyse Office.js mit POCs
