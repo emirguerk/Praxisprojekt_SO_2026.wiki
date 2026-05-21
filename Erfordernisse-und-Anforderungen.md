@@ -116,4 +116,32 @@ Die primären Benutzer müssen Hilfen direkt im Add-in verfügbar haben, um bei 
 
 Die primären Benutzer müssen wissen, welche Daten einem bestimmten Diagramm im Dokument liegen, um gezielt Änderungen vornehmen zu können.
 
-## Anforderungen
+### Erfordernisse aus der Stakeholder-Analyse
+
+**Primäre Benutzer:**
+
+Die primären Benutzer müssen eine Diagrammerstellungsfunktion verfügbar haben, um ein Diagramm in Word Online Dokumente einfügen zu können.
+
+Die primären Benutzer müssen eine Aktualisierungsfunktion für bereits eingefügte Diagramme verfügbar haben, um geänderte Daten übernehmen zu können, ohne das Diagramm neu erstellen zu müssen.
+
+Die primären Benutzer müssen Fehlermeldungen verfügbar haben, um wissen zu können was nicht funktioniert hat und wie sie das Problem beheben können.
+
+Die primären Benutzer müssen Anpassungsoptionen wie Farbe, Beschriftung und Größe direkt im Add-in verfügbar haben, um das Diagramm nach ihren Vorstellungen gestalten zu können.
+
+Die primären Benutzer müssen eine Vorschau des fertigen Diagramms vor dem Einfügen verfügbar haben, um beurteilen zu können ob das Diagramm ihren Erwartungen entspricht.
+
+**Sekundäre Benutzer:**
+
+Die sekundären Benutzer müssen einen verständlich strukturierten Code verfügbar haben, um das Add-in anpassen und als Grundlage für eigene Projekte nutzen zu können.
+
+Die sekundären Benutzer müssen eine lokale Entwicklungsumgebung verfügbar haben, um das Add-in lokal starten, testen und weiterentwickeln zu können.
+
+Die sekundären Benutzer müssen eine README-Datei mit vollständiger Installationsanleitung verfügbar haben, um das Add-in eigenständig aufsetzen zu können.
+
+**Indirekte Benutzer:**
+
+Die indirekten Benutzer müssen Diagramme verfügbar haben, die verständlich dargestellt sind, um die enthaltenen Informationen auf einen Blick erfassen zu können.
+
+Die indirekten Benutzer müssen gut lesbare Beschriftungen und Achsen in den Diagrammen verfügbar haben, um die dargestellten Daten korrekt bewerten zu können.
+
+Die indirekten Benutzer müssen Diagramme in hoher Bildqualität im Dokument verfügbar haben, um die Inhalte klar erkennen zu können.
