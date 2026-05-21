@@ -49,7 +49,7 @@ Jonas arbeitet als Freelancer und entwickelt regelmäßig Webanwendungen. Er ist
 
 Created in Miro by: [Facilitator School](https://www.facilitator.school/template/character-mix-and-match-icebreaker)
 
-Lisa leitet eine Abteilung in einem großen Unternehmen und erhält regelmäßig Berichte und Auswertungen von seinen Mitarbeitern. Er öffnet Dokumente in Word Online oder als PDF und schaut sich die darin enthaltenen Diagramme an um Entscheidungen zu treffen.
+Lisa leitet eine Abteilung in einem großen Unternehmen und erhält regelmäßig Berichte und Auswertungen von seinen Mitarbeitern. Sie öffnet Dokumente in Word Online oder als PDF und schaut sich die darin enthaltenen Diagramme an um Entscheidungen zu treffen.
 
 **Aufgaben:**
 
