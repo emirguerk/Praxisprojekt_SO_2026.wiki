@@ -1,6 +1,6 @@
 ## Erfordernisse
 
-### Erfordernisse aus den 10 Heuristiken von Nielsen:
+### Erfordernisse aus den 10 Heuristiken:
 
 **Sichtbarkeit des Systemstatus:**
 
