@@ -54,6 +54,8 @@ Die primären Benutzer müssen Hilfen direkt im Add-in verfügbar haben, um bei 
 
 Die sekundären Benutzer müssen eine vollständige README-Datei mit Installationsanleitung verfügbar haben, um das Add-in lokal aufsetzen zu können.
 
+***
+
 ### Erfordernisse aus der Wettbewerbsanalyse
 
 **Google Docs:**
@@ -75,5 +77,43 @@ Die primären Benutzer müssen ein bereits eingefügtes Diagramm direkt im Add-i
 Die primären Benutzer müssen verständliche Fehlermeldungen verfügbar haben, um Eingabefehler beheben zu können.
 
 Die primären Benutzer müssen einen Ladeindikator beim Einfügevorgang verfügbar haben, um dem Nutzer Sicherheit über den Systemstatus zu geben.
+
+***
+
+### Erfordernisse aus den Ist-Szenarien
+
+**Diagramm erstellen und einfügen:**
+
+Die primären Benutzer müssen eine Diagrammerstellungsfunktion direkt in Word Online verfügbar haben, um ein Diagramm erstellen zu können, ohne Excel Online in einem separaten Browser-Tab öffnen zu müssen.
+
+Die primären Benutzer müssen eine Dateneingabemöglichkeit direkt im Add-in verfügbar haben, um ihre Daten eingeben zu können.
+
+Die primären Benutzer müssen eine Einfügefunktion im Add-in verfügbar haben, um das fertige Diagramm direkt in ihr Word Online Dokument übernehmen zu können, ohne es manuell kopieren und einfügen zu müssen.
+
+**Diagramm aktualisieren:**
+
+Die primären Benutzer müssen eine direkte Bearbeitungsmöglichkeit für bereits eingefügte Diagramme verfügbar haben, um Daten aktualisieren zu können, ohne das Diagramm manuell löschen und ein neues Diagramm erstellen zu müssen.
+
+**Diagramm formatieren:**
+
+Die primären Benutzer müssen bestehende Formatierungen wie Drehung, Alt-Text und Größe beim Aktualisieren eines Diagramms nicht erneut eingeben, um Anpassungen bei jeder Datenänderung nicht wiederholen zu müssen.
+
+Die primären Benutzer müssen wissen, welche Formatierungen beim Ersetzen eines Diagramms verloren gehen, um entscheiden zu können, ob sie das Diagramm ersetzen oder die Daten direkt bearbeiten möchten
+
+**Diagrammtyp wechseln**
+
+Die primären Benutzer müssen eine Option ein Wechsel des Diagrammtyps direkt im Add-in verfügbar haben, um den Diagrammtyp ändern zu können, ohne das Diagramm komplett neu erstellen und manuell ersetzen zu müssen.
+
+Die primären Benutzer müssen wissen, welcher Diagrammtyp aktuell verwendet wird, um beurteilen zu können, um den Diagrammtypen wechseln zu können.
+
+**Nutzer ohne Excel-Kenntnisse:**
+
+Die primären Benutzer müssen eine grafische Benutzeroberfläche zur Diagrammerstellung verfügbar haben, um Diagramme erstellen zu können, ohne Kenntnisse in Excel Online vorauszusetzen.
+
+Die primären Benutzer müssen Hilfen direkt im Add-in verfügbar haben, um bei der Diagrammerstellung unterstützt zu werden.
+
+**Datenquelle unklar:**
+
+Die primären Benutzer müssen wissen, welche Daten einem bestimmten Diagramm im Dokument liegen, um gezielt Änderungen vornehmen zu können.
 
 ## Anforderungen
