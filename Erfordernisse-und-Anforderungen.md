@@ -1,7 +1,5 @@
 In folgenden werden Anforderungen aus den [recherchierten Erfordernissen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Erfordernisse-aus-Recherchen) ermittelt:
 
-<ul><li></li></ul>
-
 | Erfordernisse | Qualitative Nutzungsanforderungen | Quantitative Nutzungsanforderungen |
 |---------------|---------------|----------------|
 | <ul><li>Die primären Benutzer müssen einen Ladeindikator verfügbar haben, um während des Einfügevorgangs wissen zu können, dass das System arbeitet und die Aktion erfolgreich gerade läuft.</li><li>Die primären Benutzer müssen einen Ladeindikator beim Einfügevorgang verfügbar haben, um dem Nutzer Sicherheit über den Systemstatus zu geben.</li></ul> | <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul> | <ul><li>Der Ladeindikator muss so lange sichtbar bleiben bis der Vorgang vollständig abgeschlossen ist.</li></ul> |
