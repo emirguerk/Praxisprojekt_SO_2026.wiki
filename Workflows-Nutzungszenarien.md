@@ -122,7 +122,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Ablauf mit Bezug auf Nutzungsanforderungen:**
 
-1. Der Nutzer startet den Workflow und das Add-in lädt und zeigt danach in einem Fortschrittsindikator im welchem Workflow mach sich gerade befindet <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li><li>Die primären Benutzer müssen erkennen können, welche Schritte bereits abgeschlossen sind und welche noch folgen.</li><li>Der Nutzer sieht einen Fortschrittsindikator der zeigt welche Schritte bereits abgeschlossen sind und welche noch folgen.</li></ul>
+1. Der Nutzer startet den Workflow und das Add-in lädt <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
 
 2. Das Add-In lädt Informationen aus dem Diagramm und startet den [Workflow Diagramm erstellen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/#diagramm-erstellen) <ul><li>Die primären Benutzer müssen ein bereits eingefügtes Diagramm im Add-in öffnen und direkt bearbeiten können, ohne es zuerst löschen zu müssen.</li><li>Die primären Benutzer müssen die zugrunde liegenden Daten eines Diagramms direkt im Add-in öffnen und bearbeiten können.</li></ul>
 
@@ -174,7 +174,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 1. Der Nutzer startet den Workflow und das Add-in lädt <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
 
-2. Der Nutzer startet den Hilfe Workflow. Das Add-in öffnet die Hilfe ohne den aktuellen Workflow zu unterbrechen oder zu blockieren. <ul><li>Die Hilfe darf den Diagrammerstellungsprozess nicht blockieren.</li></ul>
+2. Das Add-in öffnet die Hilfe ohne den aktuellen Workflow zu unterbrechen oder zu blockieren. <ul><li>Die Hilfe darf den Diagrammerstellungsprozess nicht blockieren.</li></ul>
 
 3. Es erscheint eine Hilfe Seite für Workflow Diagramm erstellen <ul><li>Die primären Benutzer müssen in jedem Schritt der Diagrammerstellung oder bei Hilfen nur die für diesen Schritt relevanten Optionen erkennen können.</li></ul>
 
