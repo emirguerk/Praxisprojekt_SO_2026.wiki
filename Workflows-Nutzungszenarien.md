@@ -102,6 +102,8 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 * **2. a:** Wenn es sich um eine Aktualisierung handelt startet der Workflow [Diagramm Bild-Eigenschaften beibehalten](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-bild-eigenschaften-beibehalten)
 
+ **2. b:** Das Einfügen schlägt fehl weil Office.js einen Fehler wirft <ul><li>Die primären Benutzer müssen eine Fehlermeldung neben der fehlerhaften Datenzelle erkennen können, um den Fehler identifizieren zu können.</li></ul>
+
 *  **1. - 3. a:** Der Nutzer möchte den Workflow abbrechen und kommt zurück auf [Diagramm Vorschau Workflow - Schritt 2](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-vorschau) <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
 
 **Ergebnis:** Das Diagramm wurde erfolgreich in das Dokument eingefügt.
@@ -136,7 +138,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Ziel:** Ein eingefügtes Diagramm soll ersetzt werden ohne bestehende Bildeigenschaften zu entfernen
 
-**Vorbedingung:** Diagramm aktualisieren Workflow hat stattgefunden und hat Diagramm einfügen workflow Schritt 1 beendet
+**Vorbedingung:** Der Einfügen Workflow wurde gestartet und es handelt sich um eine Aktualisierung eines bestehenden Diagramms.
 
 **Schnittstelle:** Einfüge-Button
 
@@ -151,6 +153,8 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 **Alternativszenarien:**
 
 * **2. a:** Wenn Nein, wird das Dokument ersetzt und die bestehenden Formatierungen werden entfernt und ignoriert
+
+  **2. c:** Das Einfügen schlägt fehl weil Office.js einen Fehler wirft <ul><li>Die primären Benutzer müssen eine Fehlermeldung neben der fehlerhaften Datenzelle erkennen können, um den Fehler identifizieren zu können.</li></ul>
 
 **Ergebnis:** Das bestehende Diagramm wurde erfolgreich ersetzt und Formatierungen wurden nach Wunsch beibehalten oder ignoriert.
 
