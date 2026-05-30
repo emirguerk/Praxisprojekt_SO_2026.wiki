@@ -24,17 +24,17 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 5. Wenn eine Fehlermeldung erscheint geht es weiter mit **2.**, ansonsten mit **6.** <ul><li>Die primären Benutzer müssen erkennen können, dass das Erstellen des Diagramms blockiert wird solange fehlerhafte Daten vorhanden sind.</li></ul>
 
-6. Sind alle Daten gültig wird der Nutzer zum nächsten Schritt navigiert. Es startet der Vorschau Workflow -> [Diagramm Vorschau](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-vorschau)
+6. Sind alle Daten gültig wird der Nutzer zum nächsten Schritt navigiert. Es startet der Vorschau Workflow -> [Diagramm Vorschau](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-vorschau)
 
 **Alternativszenarien:**
 
-* **1. a:** Wenn das Add-in gestartet wurde aus dem [Workflow Diagramm aktuallisieren](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-aktuallisieren) kommt, lädt das Add-In die Daten aus einem bestehenden Diagramm
+* **1. a:** Wenn das Add-in gestartet wurde aus dem [Workflow Diagramm aktuallisieren](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-aktuallisieren) kommt, lädt das Add-In die Daten aus einem bestehenden Diagramm
 
 * **4. a:** Der Nutzer gibt ungültige Daten ein und es erscheint eine Fehlermeldung. <ul><li>Die primären Benutzer müssen anhand der Fehlermeldung erkennen können, wie der Fehler behoben werden kann.</li></ul>
 
   **4. b:** Der Nutzer gibt ungültige Daten ein und die Fehlerquelle wird rot markiert. <ul><li>Die primären Benutzer müssen eine Fehlermeldung neben der fehlerhaften Datenzelle erkennen können, um den Fehler identifizieren zu können.</li></ul>
 
-* **2. - 4. a:** Wenn der Nutzer Hilfe braucht, kann er diese anfordern. Es startet der Hilfe Workflow -> [HILE](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#hilfe) <ul><li>Die primären Benutzer müssen in jedem Schritt der Diagrammerstellung eine Hilfe erkennen und aufrufen können</li><li>Die Hilfe darf den Diagrammerstellungsprozess nicht blockieren.</li></ul>
+* **2. - 4. a:** Wenn der Nutzer Hilfe braucht, kann er diese anfordern. Es startet der Hilfe Workflow -> [HILE](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#hilfe) <ul><li>Die primären Benutzer müssen in jedem Schritt der Diagrammerstellung eine Hilfe erkennen und aufrufen können</li><li>Die Hilfe darf den Diagrammerstellungsprozess nicht blockieren.</li></ul>
 
   **2. - 4. b:** Der Nutzer möchte den Workflow abbrechen <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
 
@@ -48,7 +48,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Ziel:** Das erstellte Diagramm in der Vorschau beurteilen und anpassen können, bevor es ins Dokument eingefügt wird
 
-**Vorbedingung:** Der [Diagramm Erstellen Workflow](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-erstellen) wurde erfolgreich abgeschlossen und alle Daten sind gültig
+**Vorbedingung:** Der [Diagramm Erstellen Workflow](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-erstellen) wurde erfolgreich abgeschlossen und alle Daten sind gültig
 
 **Schnittstelle:** Weiter/Zurück - Button
 
@@ -60,7 +60,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 3. Das System zeigt ob das Diagramm seit der letzten Vorschau verändert wurde. Falls ja wird die Vorschau automatisch aktualisiert. Wenn der Nutzer das Diagramm weiter bearbeiten will, dann geht es weiter mit **2.**, ansonsten geht es weiter mit **4.** <ul><li>Jede Anpassung muss innerhalb der Vorschau sichtbar sein.</li><li>Die Vorschau muss unmittelbar nach einer Änderung der Daten aktualisiert werden.</li></ul>
 
-4. Der Nutzer will das Diagramm einfügen und klickt auf den Einfügen Button. [Einfügen Workflow Startet](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-einf%C3%BCgen)
+4. Der Nutzer will das Diagramm einfügen und klickt auf den Einfügen Button. [Einfügen Workflow Startet](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-einf%C3%BCgen)
 
 **Alternativszenarien:**
 
@@ -72,7 +72,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 * **2. - 4. a:** Der Nutzer möchte zurück zum Workflow Diagramm erstellen und klickt auf zurück-button <ul><li>Die primären Benutzer müssen zwischen den Schritten vor- und zurücknavigieren können, ohne bereits eingegebene Daten zu verlieren.</li></ul>
 
-  **2. - 4. b:** Wenn der Nutzer Hilfe braucht, kann er diese anfordern. Es startet der Hilfe Workflow -> [HILE](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#hilfe) <ul><li>Die primären Benutzer müssen in jedem Schritt der Diagrammerstellung eine Hilfe erkennen und aufrufen können</li><li>Die Hilfe darf den Diagrammerstellungsprozess nicht blockieren.</li></ul>
+  **2. - 4. b:** Wenn der Nutzer Hilfe braucht, kann er diese anfordern. Es startet der Hilfe Workflow -> [HILE](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#hilfe) <ul><li>Die primären Benutzer müssen in jedem Schritt der Diagrammerstellung eine Hilfe erkennen und aufrufen können</li><li>Die Hilfe darf den Diagrammerstellungsprozess nicht blockieren.</li></ul>
 
   **2. - 4. c:** Der Nutzer möchte den Workflow abbrechen <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
 
@@ -86,7 +86,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Ziel:** Das fertig erstellte Diagramm ist vollständig in das Dokument eingefügt worden.
 
-**Vorbedingung:** Der [Diagramm Vorschau Workflow](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-vorschau) wurde erfolgreich abgeschlossen und alle Daten sind gültig
+**Vorbedingung:** Der [Diagramm Vorschau Workflow](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-vorschau) wurde erfolgreich abgeschlossen und alle Daten sind gültig
 
 **Schnittstelle:** Einfügen-Button
 
@@ -100,9 +100,9 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Alternativszenarien:**
 
-* **2. a:** Wenn es sich um eine Aktualisierung handelt startet der Workflow [Diagramm Bild-Eigenschaften beibehalten](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-bild-eigenschaften-beibehalten)
+* **2. a:** Wenn es sich um eine Aktualisierung handelt startet der Workflow [Diagramm Bild-Eigenschaften beibehalten](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-bild-eigenschaften-beibehalten)
 
-*  **1. - 3. a:** Der Nutzer möchte den Workflow abbrechen und kommt zurück auf [Diagramm Vorschau Workflow - Schritt 2](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-vorschau) <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
+*  **1. - 3. a:** Der Nutzer möchte den Workflow abbrechen und kommt zurück auf [Diagramm Vorschau Workflow - Schritt 2](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-vorschau) <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
 
 **Ergebnis:** Das Diagramm wurde erfolgreich in das Dokument eingefügt.
 
@@ -122,11 +122,11 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 1. Der Nutzer startet den Workflow und das Add-in lädt <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
 
-2. Das Add-In lädt Informationen aus dem Diagramm und startet den [Workflow Diagramm erstellen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-erstellen) <ul><li>Die primären Benutzer müssen ein bereits eingefügtes Diagramm im Add-in öffnen und direkt bearbeiten können, ohne es zuerst löschen zu müssen.</li><li>Die primären Benutzer müssen die zugrunde liegenden Daten eines Diagramms direkt im Add-in öffnen und bearbeiten können.</li></ul>
+2. Das Add-In lädt Informationen aus dem Diagramm und startet den [Workflow Diagramm erstellen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/#diagramm-erstellen) <ul><li>Die primären Benutzer müssen ein bereits eingefügtes Diagramm im Add-in öffnen und direkt bearbeiten können, ohne es zuerst löschen zu müssen.</li><li>Die primären Benutzer müssen die zugrunde liegenden Daten eines Diagramms direkt im Add-in öffnen und bearbeiten können.</li></ul>
 
 **Alternativszenarien:** keine
 
-**Ergebnis:** Das Add-In hat erfolgreich die Daten aus einem bestehenden Diagramm auslesen können und hat den startet den [Workflow Diagramm erstellen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-erstellen)
+**Ergebnis:** Das Add-In hat erfolgreich die Daten aus einem bestehenden Diagramm auslesen können und hat den startet den [Workflow Diagramm erstellen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-erstellen)
 
 ## Diagramm Bild-Eigenschaften beibehalten
 
@@ -172,13 +172,13 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 2. Es erscheint eine Hilfe Seite für Workflow Diagramm erstellen <ul><li>Die primären Benutzer müssen in jedem Schritt der Diagrammerstellung oder bei Hilfen nur die für diesen Schritt relevanten Optionen erkennen können.</li></ul>
 
-3. Der Nutzer möchte den Workflow beenden und schließt die Hilfe Seite. Der Nutzer macht weiter in [Diagramm erstellen Workflow - Schritt 2](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-erstellen) <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
+3. Der Nutzer möchte den Workflow beenden und schließt die Hilfe Seite. Der Nutzer macht weiter in [Diagramm erstellen Workflow - Schritt 2](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-erstellen) <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
 
 **Alternativszenarien:**
 
 * **2. a:** Es erscheint eine Hilfe Seite für Workflow Diagramm Vorschau
 
-* **3. a:** Der Nutzer möchte den Workflow beenden und schließt die Hilfe Seite. Der Nutzer macht weiter in [Diagramm Vorschau Workflow - Schritt 2](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-vorschau) 
+* **3. a:** Der Nutzer möchte den Workflow beenden und schließt die Hilfe Seite. Der Nutzer macht weiter in [Diagramm Vorschau Workflow - Schritt 2](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-vorschau) 
 
 **Ergebnis:** Der Nutzer bekommt eine relevante Hilfe Seite mit wichtigen Informationen
 
