@@ -34,9 +34,9 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
   **4. b:** Der Nutzer gibt ungültige Daten ein und die Fehlerquelle wird rot markiert. <ul><li>Die primären Benutzer müssen eine Fehlermeldung neben der fehlerhaften Datenzelle erkennen können, um den Fehler identifizieren zu können.</li></ul>
 
-* **1. - 4. a:** Wenn der Nutzer Hilfe braucht, kann er diese anfordern. Es startet der Hilfe Workflow -> [HILE](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#hilfe) <ul><li>Die primären Benutzer müssen in jedem Schritt der Diagrammerstellung eine Hilfe erkennen und aufrufen können</li><li>Die Hilfe darf den Diagrammerstellungsprozess nicht blockieren.</li></ul>
+* **2. - 4. a:** Wenn der Nutzer Hilfe braucht, kann er diese anfordern. Es startet der Hilfe Workflow -> [HILE](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#hilfe) <ul><li>Die primären Benutzer müssen in jedem Schritt der Diagrammerstellung eine Hilfe erkennen und aufrufen können</li><li>Die Hilfe darf den Diagrammerstellungsprozess nicht blockieren.</li></ul>
 
-  **1. - 4. b:** Der Nutzer möchte den Workflow abbrechen <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
+  **2. - 4. b:** Der Nutzer möchte den Workflow abbrechen <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
 
 **Ergebnis:** Alle Daten sind gültig und der Nutzer kann mit dem nächsten Schritt den Diagramm Vorschau Workflow starten.
 
@@ -154,7 +154,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 ## Hilfe
 
-**Nutzer:**
+**Nutzer:** Primä
 
 **Aufgabe:**
 
