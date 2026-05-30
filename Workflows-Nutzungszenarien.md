@@ -78,21 +78,31 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 ## Diagramm einfügen
 
-**Nutzer:** 
+**Nutzer:** Primäre Benutzer
 
-**Aufgabe:**
+**Aufgabe:** Diagramm an der Cursor Stelle einfügen
 
-**Ziel:**
+**Ziel:** Das fertig erstellte Diagramm ist vollständig in das Dokument eingefügt worden.
 
-**Vorbedingung:**
+**Vorbedingung:** Der [Diagramm Vorschau Workflow](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-vorschau) wurde erfolgreich abgeschlossen und alle Daten sind gültig
 
-**Schnittstelle:**
+**Schnittstelle:** Einfügen-Button
 
 **Ablauf mit Bezug auf Nutzungsanforderungen:**
 
+1. Der Einfügen Workflow startet und das Add-in lädt. <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li><li>Die primären Benutzer müssen das fertige Diagramm mit einem Klick direkt aus dem Add-in in ein Word Online Dokument einfügen können.</li></ul>
+
+2. Diagramm wird an der Stelle des Cursors eingefügt und die View verschiebt sich zum eingefügtem Diagramm <ul><li>Die primären Benutzer müssen erkennen können, dass das Diagramm erfolgreich an der richtigen Stelle im Dokument eingefügt wurde.</li><li>Die primären Benutzer müssen das fertige Diagramm direkt aus dem Add-in in ihr Word Online Dokument einfügen können.</li></ul>
+
+3. Im Add-in erscheint eine Bestätigungsmeldung für 5 Sekunden. <ul><li>Die primären Benutzer müssen nach dem Einfügevorgang eine sichtbare Bestätigungsmeldung erkennen können, die ihnen mitteilt ob das Diagramm erfolgreich eingefügt oder aktuallisiert wurde.</li><li>Die Bestätigungsmeldung muss mindestens 5 Sekunden sichtbar bleiben bevor sie automatisch verschwindet.</li></ul>
+
 **Alternativszenarien:**
 
-**Ergebnis:**
+* **2. a:** Wenn es sich um eine Aktualisierung handelt starte der Workflow [Diagramm Bild-Eigenschaften beibehalten](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-bild-eigenschaften-beibehalten)
+
+*  **1. - 3. a:** Der Nutzer möchte den Workflow abbrechen und kommt zurück auf [Diagramm Vorschau Workflow - Schritt 2] (https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-vorschau) <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
+
+**Ergebnis:** Das Diagramm wurde erfolgreich in das Dokument eingefügt.
 
 ## Diagramm aktuallisieren
 
@@ -105,7 +115,27 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 **Alternativszenarien:**
 **Ergebnis:**
 
+## Diagramm Bild-Eigenschaften beibehalten
+
+**Nutzer:**
+**Aufgabe:**
+**Ziel:**
+**Vorbedingung:**
+**Schnittstelle:**
+**Ablauf mit Bezug auf Nutzungsanforderungen:**
+**Alternativszenarien:**
+**Ergebnis:**
+
 ## Hilfe
+
+**Nutzer:**
+**Aufgabe:**
+**Ziel:**
+**Vorbedingung:**
+**Schnittstelle:**
+**Ablauf mit Bezug auf Nutzungsanforderungen:**
+**Alternativszenarien:**
+**Ergebnis:**
 
 
 
