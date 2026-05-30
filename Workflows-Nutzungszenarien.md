@@ -14,7 +14,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Ablauf mit Bezug auf Nutzungsanforderungen:**
 
-1. Der Nutzer startet den Workflow und das Add-in lädt <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
+1. Der Nutzer startet den Workflow und das Add-in lädt und zeigt danach in einem Fortschrittsindikator im welchem Workflow mach sich gerade befindet <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li><li>Die primären Benutzer müssen erkennen können, welche Schritte bereits abgeschlossen sind und welche noch folgen.</li><li>Der Nutzer sieht einen Fortschrittsindikator der zeigt welche Schritte bereits abgeschlossen sind und welche noch folgen.</li></ul>
 
 2. Der Nutzer sieht ein einfache Tabelle und gibt seine Daten ein <ul><li>Die primären Benutzer müssen in einer vertrauten Tabelle Daten in Zeilen und Spalten eingeben, bearbeiten und löschen können.</li></ul>
 
@@ -54,7 +54,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Ablauf mit Bezug auf Nutzungsanforderungen:**
 
-1. Der Vorschau Workflow startet und das Add-in lädt. <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
+1. Der Nutzer startet den Workflow und das Add-in lädt und zeigt danach in einem Fortschrittsindikator im welchem Workflow mach sich gerade befindet <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li><li>Die primären Benutzer müssen erkennen können, welche Schritte bereits abgeschlossen sind und welche noch folgen.</li><li>Der Nutzer sieht einen Fortschrittsindikator der zeigt welche Schritte bereits abgeschlossen sind und welche noch folgen.</li></ul>
 
 2. Der Nutzer sieht die Vorschau des Diagramms und kann das Aussehen individuell anpassen. <ul><li>Die primären Benutzer müssen den Diagrammtyp direkt im Add-in auswählen und wechseln können.</li><li>Die primären Benutzer müssen Farben, Beschriftungen und Größe des Diagramms direkt im Add-in anpassen können</li></ul>
 
@@ -92,7 +92,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Ablauf mit Bezug auf Nutzungsanforderungen:**
 
-1. Der Einfügen Workflow startet und das Add-in lädt. <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li><li>Die primären Benutzer müssen das fertige Diagramm mit einem Klick direkt aus dem Add-in in ein Word Online Dokument einfügen können.</li></ul>
+1. Der Nutzer startet den Workflow und das Add-in lädt und zeigt danach in einem Fortschrittsindikator im welchem Workflow mach sich gerade befindet <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li><li>Die primären Benutzer müssen erkennen können, welche Schritte bereits abgeschlossen sind und welche noch folgen.</li><li>Der Nutzer sieht einen Fortschrittsindikator der zeigt welche Schritte bereits abgeschlossen sind und welche noch folgen.</li></ul>
 
 2. Diagramm wird an der Stelle des Cursors eingefügt und die View verschiebt sich zum eingefügtem Diagramm <ul><li>Die primären Benutzer müssen erkennen können, dass das Diagramm erfolgreich an der richtigen Stelle im Dokument eingefügt wurde.</li><li>Die primären Benutzer müssen das fertige Diagramm direkt aus dem Add-in in ihr Word Online Dokument einfügen können.</li></ul>
 
@@ -102,7 +102,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 * **2. a:** Wenn es sich um eine Aktualisierung handelt startet der Workflow [Diagramm Bild-Eigenschaften beibehalten](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-bild-eigenschaften-beibehalten)
 
- **2. b:** Das Einfügen schlägt fehl weil Office.js einen Fehler wirft <ul><li>Die primären Benutzer müssen eine Fehlermeldung neben der fehlerhaften Datenzelle erkennen können, um den Fehler identifizieren zu können.</li></ul>
+ **2. b:** Das Einfügen schlägt fehl weil Office.js einen Fehler wirft <ul><li>Die primären Benutzer müssen Fehlermeldungen verfügbar haben um wissen zu können was nicht funktioniert hat und wie sie das Problem beheben können.</li></ul>
 
 *  **1. - 3. a:** Der Nutzer möchte den Workflow abbrechen und kommt zurück auf [Diagramm Vorschau Workflow - Schritt 2](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-vorschau) <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
 
@@ -122,7 +122,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Ablauf mit Bezug auf Nutzungsanforderungen:**
 
-1. Der Nutzer startet den Workflow und das Add-in lädt <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
+1. Der Nutzer startet den Workflow und das Add-in lädt und zeigt danach in einem Fortschrittsindikator im welchem Workflow mach sich gerade befindet <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li><li>Die primären Benutzer müssen erkennen können, welche Schritte bereits abgeschlossen sind und welche noch folgen.</li><li>Der Nutzer sieht einen Fortschrittsindikator der zeigt welche Schritte bereits abgeschlossen sind und welche noch folgen.</li></ul>
 
 2. Das Add-In lädt Informationen aus dem Diagramm und startet den [Workflow Diagramm erstellen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/#diagramm-erstellen) <ul><li>Die primären Benutzer müssen ein bereits eingefügtes Diagramm im Add-in öffnen und direkt bearbeiten können, ohne es zuerst löschen zu müssen.</li><li>Die primären Benutzer müssen die zugrunde liegenden Daten eines Diagramms direkt im Add-in öffnen und bearbeiten können.</li></ul>
 
@@ -154,7 +154,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 * **2. a:** Wenn Nein, wird das Dokument ersetzt und die bestehenden Formatierungen werden entfernt und ignoriert
 
-  **2. c:** Das Einfügen schlägt fehl weil Office.js einen Fehler wirft <ul><li>Die primären Benutzer müssen eine Fehlermeldung neben der fehlerhaften Datenzelle erkennen können, um den Fehler identifizieren zu können.</li></ul>
+  **2. c:** Das Einfügen schlägt fehl weil Office.js einen Fehler wirft <ul><li>Die primären Benutzer müssen Fehlermeldungen verfügbar haben um wissen zu können was nicht funktioniert hat und wie sie das Problem beheben können.</li></ul>
 
 **Ergebnis:** Das bestehende Diagramm wurde erfolgreich ersetzt und Formatierungen wurden nach Wunsch beibehalten oder ignoriert.
 
@@ -174,15 +174,17 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 1. Der Nutzer startet den Workflow und das Add-in lädt <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
 
-2. Es erscheint eine Hilfe Seite für Workflow Diagramm erstellen <ul><li>Die primären Benutzer müssen in jedem Schritt der Diagrammerstellung oder bei Hilfen nur die für diesen Schritt relevanten Optionen erkennen können.</li></ul>
+2. Der Nutzer startet den Hilfe Workflow. Das Add-in öffnet die Hilfe ohne den aktuellen Workflow zu unterbrechen oder zu blockieren. <ul><li>Die Hilfe darf den Diagrammerstellungsprozess nicht blockieren.</li></ul>
 
-3. Der Nutzer möchte den Workflow beenden und schließt die Hilfe Seite. Der Nutzer macht weiter in [Diagramm erstellen Workflow - Schritt 2](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-erstellen) <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
+3. Es erscheint eine Hilfe Seite für Workflow Diagramm erstellen <ul><li>Die primären Benutzer müssen in jedem Schritt der Diagrammerstellung oder bei Hilfen nur die für diesen Schritt relevanten Optionen erkennen können.</li></ul>
+
+4. Der Nutzer möchte den Workflow beenden und schließt die Hilfe Seite. Der Nutzer macht weiter in [Diagramm erstellen Workflow - Schritt 2](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-erstellen) <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
 
 **Alternativszenarien:**
 
-* **2. a:** Es erscheint eine Hilfe Seite für Workflow Diagramm Vorschau
+* **3. a:** Es erscheint eine Hilfe Seite für Workflow Diagramm Vorschau
 
-* **3. a:** Der Nutzer möchte den Workflow beenden und schließt die Hilfe Seite. Der Nutzer macht weiter in [Diagramm Vorschau Workflow - Schritt 2](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-vorschau) 
+* **4. a:** Der Nutzer möchte den Workflow beenden und schließt die Hilfe Seite. Der Nutzer macht weiter in [Diagramm Vorschau Workflow - Schritt 2](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-vorschau) 
 
 **Ergebnis:** Der Nutzer bekommt eine relevante Hilfe Seite mit wichtigen Informationen
 
