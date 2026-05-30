@@ -28,6 +28,8 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Alternativszenarien:**
 
+* **1. a:** Wenn das Add-in gestartet wurde aus dem [Workflow Diagramm aktuallisieren](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-aktuallisieren) kommt, lädt das Add-In die Daten aus einem bestehenden Diagramm
+
 * **4. a:** Der Nutzer gibt ungültige Daten ein und es erscheint eine Fehlermeldung. <ul><li>Die primären Benutzer müssen anhand der Fehlermeldung erkennen können, wie der Fehler behoben werden kann.</li></ul>
 
   **4. b:** Der Nutzer gibt ungültige Daten ein und die Fehlerquelle wird rot markiert. <ul><li>Die primären Benutzer müssen eine Fehlermeldung neben der fehlerhaften Datenzelle erkennen können, um den Fehler identifizieren zu können.</li></ul>
@@ -106,35 +108,66 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 ## Diagramm aktuallisieren
 
-**Nutzer:**
-**Aufgabe:**
-**Ziel:**
-**Vorbedingung:**
-**Schnittstelle:**
+**Nutzer:** Primäre Benutzer
+
+**Aufgabe:** Der Nutzer will ein eingefügtes Diagramm aktuallisieren
+
+**Ziel:** Diagramm ist erfolgreich aktuallisert und ersetzt im Dokument
+
+**Vorbedingung:** Das Add-in ist in Word Online aktiv und es existiert ein eingefügtes Diagramm im Dokument
+
+**Schnittstelle:** Ribbon Butten - Diagramm aktualisieren
+
 **Ablauf mit Bezug auf Nutzungsanforderungen:**
-**Alternativszenarien:**
-**Ergebnis:**
+
+1. Der Nutzer startet den Workflow und das Add-in lädt <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
+
+2. Das Add-In lädt Informationen aus dem Diagramm und startet den [Workflow Diagramm erstellen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-erstellen) <ul><li>Die primären Benutzer müssen ein bereits eingefügtes Diagramm im Add-in öffnen und direkt bearbeiten können, ohne es zuerst löschen zu müssen.</li><li>Die primären Benutzer müssen die zugrunde liegenden Daten eines Diagramms direkt im Add-in öffnen und bearbeiten können.</li></ul>
+
+**Alternativszenarien:** keine
+
+**Ergebnis:** Das Add-In hat erfolgreich die Daten aus einem bestehenden Diagramm auslesen können und hat den startet den [Workflow Diagramm erstellen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-erstellen)
 
 ## Diagramm Bild-Eigenschaften beibehalten
 
-**Nutzer:**
-**Aufgabe:**
-**Ziel:**
-**Vorbedingung:**
-**Schnittstelle:**
+**Nutzer:** Primäre Benutzer
+
+**Aufgabe:** Der Nutzer will ein Diagramm aktualisieren ohne bestehende Bildeigenschaften zu verlieren
+
+**Ziel:** Ein eingefügtes Diagramm soll ersetzt werden ohne bestehende Bildeigenschaften zu entfernen
+
+**Vorbedingung:** Diagramm aktualisieren Workflow hat stattgefunden und hat Diagramm einfügen workflow Schritt 1 beendet
+
+**Schnittstelle:** Einfüge-Button
+
 **Ablauf mit Bezug auf Nutzungsanforderungen:**
+
+1. Es erscheint eine Frage an den Nutzer: "Möchten Sie die bestehenden Formatierungen wie Drehungen, Alt-Texte und Größen beibehalten?" <ul><li>Die primären Benutzer müssen beim Aktualisieren eines Diagramms erkennen können, dass bestehende Formatierungen wie Drehung, Alt-Text und Größe erhalten bleiben.</li></ul>
+
+2. Wenn Ja, wird das Dokument ersetzt und die bestehenden Formatierungen werden nicht entfernt
+
 **Alternativszenarien:**
-**Ergebnis:**
+
+* **2. a:** Wenn Nein, wird das Dokument ersetzt und die bestehenden Formatierungen werden entfernt und ignoriert
+
+**Ergebnis:** Das bestehnde Diagramm wurde erfolreich ersetzt und Formatierungen wurden nach Wunsch beibehalten oder ignoriert.
 
 ## Hilfe
 
 **Nutzer:**
+
 **Aufgabe:**
+
 **Ziel:**
+
 **Vorbedingung:**
+
 **Schnittstelle:**
+
 **Ablauf mit Bezug auf Nutzungsanforderungen:**
+
 **Alternativszenarien:**
+
 **Ergebnis:**
 
 
