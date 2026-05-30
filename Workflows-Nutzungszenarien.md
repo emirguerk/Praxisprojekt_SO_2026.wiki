@@ -196,18 +196,18 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Ablauf mit Bezug auf Nutzungsanforderungen:**
 
-1. Der Entwickler öffnet das GitHub Repository und liest die README-Datei <ul><li>Die sekundären Benutzer müssen in der README-Datei alle notwendigen Schritte zur Installation und zum lokalen Starten des Add-ins erkennen und nachvollziehen können.</li><li>Jeder Installationsschritt muss mit wenigen Sätzen beschrieben sein um die Lesbarkeit zu gewährleisten.</li></ul>
+1. Der Sekundäre Benutzer öffnet das GitHub Repository und liest die README-Datei <ul><li>Die sekundären Benutzer müssen in der README-Datei alle notwendigen Schritte zur Installation und zum lokalen Starten des Add-ins erkennen und nachvollziehen können.</li><li>Jeder Installationsschritt muss mit wenigen Sätzen beschrieben sein um die Lesbarkeit zu gewährleisten.</li></ul>
 
-2. Der Entwickler folgt der Installationsanleitung und setzt die lokale Entwicklungsumgebung auf <ul><li>Die lokale Entwicklungsumgebung muss mit wenigen Befehlen startbar sein.</li></ul>
+2. Der Sekundäre Benutzer folgt der Installationsanleitung und setzt die lokale Entwicklungsumgebung auf <ul><li>Die lokale Entwicklungsumgebung muss mit wenigen Befehlen startbar sein.</li></ul>
 
-3. Der Entwickler startet das Add-in lokal und testet es in Word Online <ul><li>Die sekundären Benutzer müssen das Add-in lokal starten, testen und weiterentwickeln können.</li></ul>
+3. Der Sekundäre Benutzer startet das Add-in lokal und testet es in Word Online <ul><li>Die sekundären Benutzer müssen das Add-in lokal starten, testen und weiterentwickeln können.</li></ul>
 
-4. Der Entwickler öffnet den Code und schaut sich die Struktur an <ul><li>Die sekundären Benutzer müssen einzelne Komponenten des Codes erkennen und gezielt anpassen können, ohne den gesamten Code verstehen zu müssen.</li></ul>
+4. Der Sekundäre Benutzer öffnet den Code und schaut sich die Struktur an <ul><li>Die sekundären Benutzer müssen einzelne Komponenten des Codes erkennen und gezielt anpassen können, ohne den gesamten Code verstehen zu müssen.</li></ul>
 
 **Alternativszenarien:**
 
-* **4. a:** Der Entwickler versteht eine Funktion nicht und sucht nach mehr Kontext <ul><li>Jede große Komponente im Code muss mit mindestens einem Kommentar versehen sein der erklärt was sie tut.</li></ul>
+* **4. a:** Der Sekundäre Benutzer versteht eine Funktion nicht und sucht nach mehr Kontext in den Kommentaren <ul><li>Jede große Komponente im Code muss mit mindestens einem Kommentar versehen sein der erklärt was sie tut.</li></ul>
 
-  **4. b:** Der Entwickler findet keine passende Komponente und öffnet eine Grafik als Übersicht des Repositorys um die Struktur besser zu verstehen <ul><li>Eine Grafik im Repository muss beschreiben wie das Repository grafisch aufgebaut ist</li></ul>
+  **4. b:** Der Sekundäre Benutzer findet keine passende Komponente und öffnet eine Grafik als Übersicht des Repositorys um die Struktur besser zu verstehen <ul><li>Eine Grafik im Repository muss beschreiben wie das Repository grafisch aufgebaut ist</li></ul>
 
-**Ergebnis:** Der Entwickler hat das Add-in erfolgreich lokal aufgesetzt, den Code verstanden und kann ihn gezielt anpassen.
+**Ergebnis:** Der Sekundäre Benutzer hat das Add-in erfolgreich lokal aufgesetzt, den Code verstanden und kann ihn gezielt anpassen.
