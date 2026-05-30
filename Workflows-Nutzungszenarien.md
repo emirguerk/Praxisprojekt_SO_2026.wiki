@@ -1,7 +1,5 @@
 Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe mit dem Add-in erledigt. Als Grundlage dient die Gliederung aus dem Buch "[Basiswissen Usability und User Experience](https://content-select.com/media/moz_viewer/63fefb01-55dc-4381-873e-004bac1b0009)". Diese Gliederung wird mit weiteren relevanten Aspekten erweitert.
 
-<ul><li></li></ul>
-
 ## Diagramm erstellen
 
 **Nutzer:** Primäre Benutzer
@@ -42,15 +40,58 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 ## Diagramm Vorschau
 
+**Nutzer:** Primäre Benutzer
+
+**Aufgabe:** Diagramm Vorschau anzeigen und anpassen
+
+**Ziel:** Das erstellte Diagramm in der Vorschau beurteilen und anpassen können, bevor es ins Dokument eingefügt wird
+
+**Vorbedingung:** Der [Diagramm Erstellen Workflow](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-erstellen) wurde erfolgreich abgeschlossen und alle Daten sind gültig
+
+**Schnittstelle:** Weiter/Zurück - Button
+
+**Ablauf mit Bezug auf Nutzungsanforderungen:**
+
+1. Der Vorschau Workflow startet und das Add-in lädt. <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
+
+2. Der Nutzer sieht die Vorschau des Diagramms und kann das Aussehen individuell anpassen. <ul><li>Die primären Benutzer müssen den Diagrammtyp direkt im Add-in auswählen und wechseln können.</li><li>Die primären Benutzer müssen Farben, Beschriftungen und Größe des Diagramms direkt im Add-in anpassen können</li></ul>
+
+3. Das System zeigt ob das Diagramm seit der letzten Vorschau verändert wurde. Falls ja wird die Vorschau automatisch aktualisiert. Wenn der Nutzer das Diagramm weiter bearbeiten will, dann geht es weiter mit **2.**, ansonsten geht es weiter mit **4.** <ul><li>Jede Anpassung muss innerhalb der Vorschau sichtbar sein.</li><li>Die Vorschau muss unmittelbar nach einer Änderung der Daten aktualisiert werden.</li></ul>
+
+4. Der Nutzer will das Diagramm einfügen und klickt auf den Einfügen Button. [Einfügen Workflow Startet](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#diagramm-einf%C3%BCgen)
+
+**Alternativszenarien:**
+
+* **1. a:** Falls der Nutzer bereits eine Vorschau erstellt hatte werden diese Anpassungen geladen <ul><li>Die primären Benutzer müssen zwischen den Schritten vor- und zurücknavigieren können, ohne bereits eingegebene Daten zu verlieren.</li></ul>
+
+* **2. - 3. a:** Der Nutzer will die Vorschau in ausreichender Größe sehen, um besser beurteilen zu können. Dazu klickt er auf ein Zoomen-Button <ul><li>Die primären Benutzer müssen die Vorschau in einer ausreichenden Größe erkennen können, um Details wie Beschriftungen und Achsen beurteilen zu können.</li><li>Die primären Benutzer müssen von der ausreichenden Größe einen Schritt zurückgehen können, um die Daten zu verändern, und die Vorschau muss die geänderten Daten sofort aktualisiert anzeigen.</li></ul>
+
+* **3. a:** Das System zeigt ob das Diagramm seit der letzten Vorschau verändert wurde. Falls nein wird die Vorschau nicht aktualisiert.
+
+* **1. - 4. a:** Der Nutzer möchte zurück zum Workflow Diagramm erstellen und klickt auf zurück-button <ul><li>Die primären Benutzer müssen zwischen den Schritten vor- und zurücknavigieren können, ohne bereits eingegebene Daten zu verlieren.</li></ul>
+
+  **1. - 4. b:** Wenn der Nutzer Hilfe braucht, kann er diese anfordern. Es startet der Hilfe Workflow -> [HILE](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/_edit#hilfe) <ul><li>Die primären Benutzer müssen in jedem Schritt der Diagrammerstellung eine Hilfe erkennen und aufrufen können</li><li>Die Hilfe darf den Diagrammerstellungsprozess nicht blockieren.</li></ul>
+
+  **1. - 4. c:** Der Nutzer möchte den Workflow abbrechen <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
+
+**Ergebnis:** Das Diagramm ist nach den Wünschen des Nutzers angepasst und der Nutzer kann mit dem Einfügen Workflow fortfahren.
+
 ## Diagramm einfügen
 
-**Nutzer:**
+**Nutzer:** 
+
 **Aufgabe:**
+
 **Ziel:**
+
 **Vorbedingung:**
+
 **Schnittstelle:**
+
 **Ablauf mit Bezug auf Nutzungsanforderungen:**
+
 **Alternativszenarien:**
+
 **Ergebnis:**
 
 ## Diagramm aktuallisieren
