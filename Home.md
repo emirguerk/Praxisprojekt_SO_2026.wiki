@@ -135,6 +135,7 @@ In dieser Phase wird der Nutzungskontext im Hinblick auf die erste Forschungsfra
 * [Persona](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Persona)
 * [Erfodernisse und Anforderungen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Erfordernisse-und-Anforderungen)
 * [Workflows/UseCase entwicklen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien)
+* [FlowCharts erstellen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Nutzungszenarien-Flowchart)
 
 ### Meilenstein 4: Technische Analyse Office.js mit POCs
 
