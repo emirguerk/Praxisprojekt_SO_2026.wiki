@@ -30,9 +30,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 * **1. a:** Wenn das Add-in gestartet wurde aus dem [Workflow Diagramm aktuallisieren](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-aktuallisieren) kommt, lädt das Add-In die Daten aus einem bestehenden Diagramm
 
-* **4. a:** Der Nutzer gibt ungültige Daten ein und es erscheint eine Fehlermeldung. <ul><li>Die primären Benutzer müssen anhand der Fehlermeldung erkennen können, wie der Fehler behoben werden kann.</li></ul>
-
-  **4. b:** Der Nutzer gibt ungültige Daten ein und die Fehlerquelle wird rot markiert. <ul><li>Die primären Benutzer müssen eine Fehlermeldung neben der fehlerhaften Datenzelle erkennen können, um den Fehler identifizieren zu können.</li></ul>
+* **4. a:** Der Nutzer gibt ungültige Daten ein und es erscheint eine Fehlermeldung. Die Fehlerquelle wird rot markiert. <ul><li>Die primären Benutzer müssen anhand der Fehlermeldung erkennen können, wie der Fehler behoben werden kann.</li><li>Die primären Benutzer müssen eine Fehlermeldung neben der fehlerhaften Datenzelle erkennen können, um den Fehler identifizieren zu können.</li></ul>
 
 * **2. - 4. a:** Wenn der Nutzer Hilfe braucht, kann er diese anfordern. Es startet der Hilfe Workflow -> [HILE](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#hilfe) <ul><li>Die primären Benutzer müssen in jedem Schritt der Diagrammerstellung eine Hilfe erkennen und aufrufen können</li><li>Die Hilfe darf den Diagrammerstellungsprozess nicht blockieren.</li></ul>
 
