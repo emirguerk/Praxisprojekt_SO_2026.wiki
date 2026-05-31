@@ -78,3 +78,34 @@ Hello World UI:
 * Workflows/UseCase entwicklen
 
 ***
+
+### Meilenstein 3: UX Konzept mit Workflows definieren
+
+**Deadline:** 31.05.2026
+
+**Was ist das Ziel?**
+
+* Workflows erstellen aus Erfordernissen und Anforderungen
+
+**Was wurde gemacht?**
+
+* Stakeholderanalyse
+* Persona
+* Erfodernisse und Anforderungen
+* Workflows/UseCase entwicklen
+
+**Wo gab es Probleme? Was wurde gemacht um das Problem zu lösen?**
+
+* Wie schreibt man ein Nutzungsszenario und was ist wichtig? -> Was haben andere gemacht. Was sagt AI? Was sagt das Iso 9241?
+
+**Bilddokumentation?**
+
+<img width="900" height="750" alt="FlowChart Nutzungszenarien" src="https://github.com/user-attachments/assets/6e0d142a-237c-46e7-ac33-a84cd9ab81f9" />
+
+**Was wird als nächstes gemacht?**
+
+* Planen von Office.js untersuchen
+* Office.js analysieren
+* POC aufbauen und implementieren
+
+***
