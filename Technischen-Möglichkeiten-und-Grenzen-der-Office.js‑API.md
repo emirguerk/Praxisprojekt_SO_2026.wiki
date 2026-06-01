@@ -1,4 +1,4 @@
-Im folgenden werden Technische Möglichekeiten und Grenzen der Office.js-API untersucht:
+Im folgenden werden Technische Möglichkeiten und Grenzen der Office.js-API untersucht:
 
 | Was passiert im Workflow? | Was wird technisch gebraucht? | Technische Möglichkeit | Technische Grenze |
 |---------------------------|-------------------------------|------------------------|-------------------|
