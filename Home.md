@@ -143,7 +143,9 @@ In dieser Phase wird der Nutzungskontext im Hinblick auf die erste Forschungsfra
 
 In dieser Phase werden die technischen Möglichkeiten und Grenzen der Office.js‑API systematisch untersucht und dokumentiert. Auf Basis dieser Recherche sollen Proofs of Concept für die Workflows entstehen.
 
-* TBD
+* [Technischen Möglichkeiten und Grenzen der Office.js‑API]()
+* [Nutzbarkeit an den Workflows untersuchen]()
+* [POCs aufstellen für die Workflows]()
 
 ### Meilenstein 5: UI-Design
 
