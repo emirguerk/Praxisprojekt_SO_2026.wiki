@@ -10,7 +10,7 @@ Die primären Benutzer müssen wissen ob das Diagramm erfolgreich in das Dokumen
 
 Die primären Benutzer müssen den passenden Diagrammtyp verfügbar haben, ohne technische Fachbegriffe verstehen zu müssen.
 
-Die primären Benutzer müssen ihre Daten eingeben können, ohne eine Eingabelogik erlernen zu müssen.
+Die primären Benutzer müssen eine Eingabemöglichkeit verfügbar haben, um ihre Daten eingeben können, ohne eine Eingabelogik erlernen zu müssen.
 
 ### Benutzerkontrolle und Freiheit:
 
@@ -84,7 +84,7 @@ Die primären Benutzer müssen wissen ob das System arbeitet, um Sicherheit übe
 
 Die primären Benutzer müssen eine Diagrammerstellungsfunktion verfügbar haben, ohne eine externe Anwendung öffnen zu müssen.
 
-Die primären Benutzer müssen ihre Daten direkt eingeben können, um ein Diagramm erstellen zu können.
+Die primären Benutzer müssen eine Eingabemöglichkeit verfügbar haben, um ihre Daten direkt eingeben können, um ein Diagramm erstellen zu können.
 
 Die primären Benutzer müssen eine Einfügefunktion verfügbar haben , um das fertige Diagramm in ihr Word Online Dokument übernehmen können, ohne es manuell kopieren und einfügen zu müssen.
 
