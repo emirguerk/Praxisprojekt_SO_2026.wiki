@@ -64,9 +64,9 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 * **1. a:** Falls der Nutzer bereits eine Vorschau erstellt hatte werden diese Anpassungen geladen <ul><li>Die primären Benutzer müssen zwischen den Schritten vor- und zurücknavigieren können, ohne bereits eingegebene Daten zu verlieren.</li></ul>
 
-* **2. - 3. a:** Der Nutzer will die Vorschau in ausreichender Größe sehen, um besser beurteilen zu können. Dazu klickt er auf ein Zoomen-Button <ul><li>Die primären Benutzer müssen die Vorschau in einer ausreichenden Größe öffnen können, um Details wie Beschriftungen und Achsen beurteilen zu können.</li><li>Die primären Benutzer müssen von der ausreichenden Größe einen Schritt zurückgehen können, um die Daten zu verändern, und die Vorschau muss die geänderten Daten sofort aktualisiert anzeigen.</li></ul>
+* **2. - 3. a:** Der Nutzer will die Vorschau in ausreichender Größe sehen, um besser beurteilen zu können. Dazu klickt er auf ein Zoomen-Button <ul><li>Die primären Benutzer müssen die Vorschau in einer ausreichenden Größe öffnen können, um Details wie Beschriftungen und Achsen beurteilen zu können.</li></ul>
 
-* **3. a:** Das System zeigt ob das Diagramm seit der letzten Vorschau verändert wurde. Falls nein wird die Vorschau nicht aktualisiert.
+* **3. a:** Das System zeigt ob das Diagramm seit der letzten Vorschau verändert wurde. Falls nein wird die Vorschau nicht aktualisiert. <ul><li>Die primären Benutzer müssen von der ausreichenden Größe einen Schritt zurückgehen können, um die Daten zu verändern, und die Vorschau muss die geänderten Daten sofort aktualisiert anzeigen.</li></ul>
 
 * **2. - 4. a:** Der Nutzer möchte zurück zum Workflow Diagramm erstellen und klickt auf zurück-button <ul><li>Die primären Benutzer müssen zwischen den Schritten vor- und zurücknavigieren können, ohne bereits eingegebene Daten zu verlieren.</li></ul>
 
