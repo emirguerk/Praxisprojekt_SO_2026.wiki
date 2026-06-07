@@ -36,7 +36,7 @@ Die sekundären Benutzer müssen Wissen über das Add-in Anleitung verfügbar ha
 
 ### Ästhetisches und minimalistisches Design:
 
-Die primären Benutzer müssen sich nur auf die Diagrammerstellung konzentrieren können, ohne durch irrelevante Optionen abgelenkt zu werden.
+Die primären Benutzer müssen nur relevante Informationen verfügar haben, um sich nur auf die eine Aufgabe konzentrieren zu können.
 
 Die indirekten Benutzer müssen die dargestellten Daten in einem Diagramm klar erkennen können, um sie korrekt bewerten zu können.
 
