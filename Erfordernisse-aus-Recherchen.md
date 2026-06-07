@@ -18,7 +18,7 @@ Die primären Benutzer müssen eine Abbruchmöglichkeit verfügbar haben, ohne u
 
 ### Konsistenz und Standards:
 
-Die primären Benutzer müssen wissen dass gleichartige Aktionen im Add-in immer gleich funktionieren, um Funktionen wiedererkennen zu können.
+Die primären Benutzer müssen gleichartige Aktionen verfügbar haben, um Funktionen wiedererkennen zu können.
 
 ### Fehlervermeidung:
 
