@@ -10,11 +10,11 @@ Die primären Benutzer müssen wissen ob das Diagramm erfolgreich in das Dokumen
 
 Die primären Benutzer müssen den passenden Diagrammtyp verfügbar haben, ohne technische Fachbegriffe verstehen zu müssen.
 
-Die primären Benutzer müssen ein Tabelle verfügbar haben, um Daten eingeben zu können.
+Die primären Benutzer müssen ihre Daten eingeben können, ohne eine Eingabelogik erlernen zu müssen.
 
 ### Benutzerkontrolle und Freiheit:
 
-Die primären Benutzer müssen eine Abbruchmöglichkeit verfügbar haben, um den Prozess jederzeit beenden zu können.
+Die primären Benutzer müssen den Diagrammerstellungsprozess jederzeit beenden können, ohne ungewollte Änderungen im Dokument zu hinterlassen.
 
 ### Konsistenz und Standards:
 
@@ -36,7 +36,7 @@ Die sekundären Benutzer müssen Wissen über das Add-in verfügbar haben, um es
 
 ### Ästhetisches und minimalistisches Design:
 
-Die primären Benutzer müssen eine übersichtliche Benutzeroberfläche verfügbar haben, um sich auf diese Aufgabe konzentrieren zu können.
+Die primären Benutzer müssen sich auf die Diagrammerstellung konzentrieren können, ohne durch irrelevante Optionen abgelenkt zu werden.
 
 Die indirekten Benutzer müssen die dargestellten Daten in einem Diagramm klar erkennen können, um sie korrekt bewerten zu können.
 
