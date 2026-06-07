@@ -66,7 +66,7 @@ Die primären Benutzer müssen wissen welcher Diagrammtyp aktuell verwendet wird
 
 Die primären Benutzer müssen den Erstellungsprozess nachvollziehen können, um zu wissen was als nächstes zu tun ist.
 
-Die primären Benutzer müssen eine Vorschau des Diagramms verfügbar haben, um das Ergebnis bewerten zu können.
+Die primären Benutzer müssen das Ergebnis ihrer Dateneingabe als Diagramm sehen können, bevor es ins Dokument eingefügt wird, um das Ergebnis bewerten zu können.
 
 Die primären Benutzer müssen wissen wie sie ein eingefügtes Diagramm bearbeiten können, um Änderungen vornehmen zu können.
 
@@ -82,15 +82,15 @@ Die primären Benutzer müssen wissen ob das System arbeitet, um Sicherheit übe
 
 ### Diagramm erstellen und einfügen:
 
-Die primären Benutzer müssen eine Diagrammerstellungsfunktion verfügbar haben, um ein Diagramm erstellen zu können.
+Die primären Benutzer müssen ein Diagramm erstellen können, ohne eine externe Anwendung öffnen zu müssen.
 
-Die primären Benutzer müssen eine Dateneingabemöglichkeit verfügbar haben, um ihre Daten eingeben zu können.
+Die primären Benutzer müssen ihre Daten direkt eingeben können, um ein Diagramm erstellen zu können.
 
-Die primären Benutzer müssen eine Einfügefunktion verfügbar haben, um ein fertige Diagramm direkt in ihr Word Online Dokument übernehmen zu können.
+Die primären Benutzer müssen das fertige Diagramm in ihr Word Online Dokument übernehmen können, ohne es extern manuell kopieren und einfügen zu müssen.
 
 ### Diagramm aktualisieren:
 
-Die primären Benutzer müssen eine Bearbeitungsmöglichkeit für eingefügte Diagramme verfügbar haben, um Daten aktualisieren zu können.
+Die primären Benutzer müssen Daten eines eingefügten Diagramms aktualisieren können, ohne das Diagramm manuell löschen und neu erstellen zu müssen.
 
 ### Diagramm formatieren:
 
@@ -100,9 +100,9 @@ Die primären Benutzer müssen wissen, welche Formatierungen beim Ersetzen eines
 
 ### Diagrammtyp wechseln
 
-Die primären Benutzer müssen einen Diagrammtyp Wechsel verfügbar haben, um den Diagrammtyp ändern können.
+Die primären Benutzer müssen den Diagrammtyp ändern können, ohne das Diagramm komplett neu erstellen zu müssen.
 
-Die primären Benutzer müssen wissen, welcher Diagrammtyp aktuell verwendet wird, um den Diagrammtypen wechseln zu können.
+Die primären Benutzer müssen wissen welcher Diagrammtyp aktuell verwendet wird, um beurteilen zu können ob ein anderer Typ besser geeignet wäre.
 
 ### Nutzer ohne Excel-Kenntnisse:
 
@@ -128,7 +128,7 @@ Die primären Benutzer müssen wissen was nicht funktioniert hat und wie sie das
 
 Die primären Benutzer müssen das Aussehen des Diagramms anpassen können, um es nach ihren Vorstellungen gestalten zu können.
 
-Die primären Benutzer müssen das fertige Diagrammbeurteilen können, bevor es in ein Dokument eingefügt wird.
+Die primären Benutzer müssen das fertige Diagramm beurteilen können, bevor es in ein Dokument eingefügt wird.
 
 ### Sekundäre Benutzer:
 
