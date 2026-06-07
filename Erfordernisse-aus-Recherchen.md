@@ -14,6 +14,7 @@ Die primären Benutzer müssen ihre Daten eingeben können, ohne eine Eingabelog
 
 ### Benutzerkontrolle und Freiheit:
 
+Die primären Benutzer müssen eine Abbruchmöglichkeit verfügbar haben, ohne ungewollte Änderungen im Dokument zu hinterlassen.
 Die primären Benutzer müssen den Diagrammerstellungsprozess jederzeit beenden können, ohne ungewollte Änderungen im Dokument zu hinterlassen.
 
 ### Konsistenz und Standards:
@@ -32,10 +33,12 @@ Die primären Benutzer müssen wissen welche Anpassungsmöglichkeiten verfügbar
 
 Die primären Benutzer müssen einen effizienten Diagrammerstellungsprozess verfügbar haben, ohne unnötige Schritte machen zu müssen.
 
+Die sekundären Benutzer müssen Wissen über das Add-in Anleitung verfügbar haben, um es effizient anpassen und erweitern zu können.
 Die sekundären Benutzer müssen Wissen über das Add-in verfügbar haben, um es effizient anpassen und erweitern zu können.
 
 ### Ästhetisches und minimalistisches Design:
 
+Die primären Benutzer müssen sich nur auf die Diagrammerstellung konzentrieren können, ohne durch irrelevante Optionen abgelenkt zu werden.
 Die primären Benutzer müssen sich auf die Diagrammerstellung konzentrieren können, ohne durch irrelevante Optionen abgelenkt zu werden.
 
 Die indirekten Benutzer müssen die dargestellten Daten in einem Diagramm klar erkennen können, um sie korrekt bewerten zu können.
@@ -66,6 +69,7 @@ Die primären Benutzer müssen wissen welcher Diagrammtyp aktuell verwendet wird
 
 Die primären Benutzer müssen den Erstellungsprozess nachvollziehen können, um zu wissen was als nächstes zu tun ist.
 
+Die primären Benutzer müssen ein Vorschau des Diagramms verfügbar haben, bevor es ins Dokument eingefügt wird, um das Ergebnis bewerten zu können.
 Die primären Benutzer müssen das Ergebnis ihrer Dateneingabe als Diagramm sehen können, bevor es ins Dokument eingefügt wird, um das Ergebnis bewerten zu können.
 
 Die primären Benutzer müssen wissen wie sie ein eingefügtes Diagramm bearbeiten können, um Änderungen vornehmen zu können.
@@ -82,14 +86,16 @@ Die primären Benutzer müssen wissen ob das System arbeitet, um Sicherheit übe
 
 ### Diagramm erstellen und einfügen:
 
-Die primären Benutzer müssen ein Diagramm erstellen können, ohne eine externe Anwendung öffnen zu müssen.
+Die primären Benutzer müssen eine Diagrammerstellungsfunktion verfügbar haben, ohne eine externe Anwendung öffnen zu müssen.
 
 Die primären Benutzer müssen ihre Daten direkt eingeben können, um ein Diagramm erstellen zu können.
 
+Die primären Benutzer müssen eine Einfügefunktion verfügbar haben , um das fertige Diagramm in ihr Word Online Dokument übernehmen können, ohne es manuell kopieren und einfügen zu müssen.
 Die primären Benutzer müssen das fertige Diagramm in ihr Word Online Dokument übernehmen können, ohne es extern manuell kopieren und einfügen zu müssen.
 
 ### Diagramm aktualisieren:
 
+Die primären Benutzer müssen eine Aktuallisierungsfunktion verfügbar haben, um Daten eines eingefügten Diagramms verändern zu können, ohne das Diagramm manuell löschen und neu erstellen zu müssen.
 Die primären Benutzer müssen Daten eines eingefügten Diagramms aktualisieren können, ohne das Diagramm manuell löschen und neu erstellen zu müssen.
 
 ### Diagramm formatieren:
@@ -100,6 +106,7 @@ Die primären Benutzer müssen wissen, welche Formatierungen beim Ersetzen eines
 
 ### Diagrammtyp wechseln
 
+Die primären Benutzer müssen eine Wechsel des Diagrammtyp verfügbar haben, ohne das Diagramm komplett neu erstellen zu müssen.
 Die primären Benutzer müssen den Diagrammtyp ändern können, ohne das Diagramm komplett neu erstellen zu müssen.
 
 Die primären Benutzer müssen wissen welcher Diagrammtyp aktuell verwendet wird, um beurteilen zu können ob ein anderer Typ besser geeignet wäre.
@@ -120,14 +127,18 @@ Die primären Benutzer müssen Daten eines Diagramm verfügbar haben, um gezielt
 
 ### Primäre Benutzer:
 
+Die primären Benutzer müssen eine Einfügefunktion verfügbar haben, um ein Diagramms in Word Online Dokumente einfügen können.
 Die primären Benutzer müssen ein Diagramm in Word Online Dokumente einfügen können.
 
+Die primären Benutzer müssen eine Aktuallisierungsfunktion verfügbar haben, um geänderte Daten in einem bereits eingefügten Diagramm übernehmen können, ohne das Diagramm neu erstellen zu müssen.
 Die primären Benutzer müssen geänderte Daten in einem bereits eingefügten Diagramm übernehmen können, ohne das Diagramm neu erstellen zu müssen.
 
 Die primären Benutzer müssen wissen was nicht funktioniert hat und wie sie das Problem beheben können.
 
+Die primären Benutzer müssen eine Anpassungsmöglichkeit verfügbar haben, um das Aussehen des Diagramms nach ihren Vorstellungen anpassen zu können.
 Die primären Benutzer müssen das Aussehen des Diagramms anpassen können, um es nach ihren Vorstellungen gestalten zu können.
 
+Die primären Benutzer müssen eine Vorschau verfügbar haben, um das fertige Diagramm beurteilen können, bevor es in ein Dokument eingefügt wird.
 Die primären Benutzer müssen das fertige Diagramm beurteilen können, bevor es in ein Dokument eingefügt wird.
 
 ### Sekundäre Benutzer:
