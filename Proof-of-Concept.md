@@ -114,7 +114,7 @@ Es soll herausgefunden werden ob die zugrunde liegenden Daten eines Diagramms im
 
 ### Fallbacks
 
-* Können mehrere ContentControls mit demselben Tag nicht unterschieden werden, generiert das Add-in automatisch eine eindeutige ID die als Tag gesetzt wird. Für alle tags soll das gemacht werden. Anschließend soll nochmal verscuht werden das ausgewählte Diagramm zu öffnen im Add-in.
+* Können mehrere ContentControls mit demselben Tag nicht unterschieden werden, generiert das Add-in automatisch eine eindeutige ID die als Tag gesetzt wird. Für alle tags soll das gemacht werden. Anschließend soll nochmal versucht werden das ausgewählte Diagramm zu öffnen im Add-in.
 * Schlägt `customXmlParts.add()` fehl, wird das Diagramm trotzdem normal eingefügt, aber ohne gespeicherte Metadaten. Der Nutzer erhält eine Information, dass das Diagramm wurde eingefügt,aber eine spätere Aktualisierung über das Add-in ist für dieses Diagramm nicht möglich.
 
 ### Ergebnis
