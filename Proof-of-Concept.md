@@ -123,7 +123,7 @@ Es soll herausgefunden werden ob die zugrunde liegenden Daten eines Diagramms im
 
 ---
 
-POC: Bestehendes Bild ersetzen ohne Eigenschaften zu verlieren
+## POC: Bestehendes Bild ersetzen ohne Eigenschaften zu verlieren
 
 ### Beschreibung
 
