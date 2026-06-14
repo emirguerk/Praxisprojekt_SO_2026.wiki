@@ -31,7 +31,9 @@ Der POC war erfolgreich. ApexCharts liefert ein Base64-kodiertes PNG, das von `i
 
 ### Nutzbarkeit
 
-Im Add-in kann mit dem Diagramm interagiert werden. Sobald es in das Word-Dokument eingefügt wird, handelt es sich um ein statisches Bild. Eine nachträgliche Interaktion mit dem Diagram ist nicht mehr möglich. Dies ist eine Grenze von `insertInlinePictureFromBase64()`, da die Methode ausschließlich Standbilder in das Dokument einbetten kann und Office-js keine Möglichekit bietet echte Diagramme in ein Word Online Dokument einzubinden.
+Im Add-in kann mit dem Diagramm interagiert werden. Sobald es in das Word-Dokument eingefügt wird, handelt es sich um ein statisches Bild. Eine nachträgliche Interaktion mit dem Diagram ist nicht mehr möglich. Dies ist eine Grenze von `insertInlinePictureFromBase64()`, da die Methode ausschließlich Standbilder in das Dokument einbetten kann und Office-js keine Möglichekit bietet echte Diagramme in ein Word Online Dokument einzubinden. Zusätzlich ist zu beachten dass bei einer kleinen Add-in-Fenstergröße mit vielen Datenpunkten, Spalten oder Reihen die Werte im Diagramm sehr klein werden und sich gegenseitig überschneiden können. Dies beeinträchtigt die Lesbarkeit des Diagramms
+
+
 
 ---
 
@@ -100,6 +102,11 @@ Der POC war erfolgreich. Das Base64-kodierte Bild wird über `insertInlinePictur
 
 ### Nutzbarkeit
 
+Das eingefügte Diagramm verhält sich wie ein echtes Word-Bild. Es kann in der Größe angepasst, verschoben, angepasst werden. Bei einer Skalierung ist das Bild minimal verpixelt, die jedoch das nicht unschärfer machen und die Lesbarkeit des Diagramms nicht beeinträchtigen.
+Bei Donut-Diagrammen mit vielen Elementen kann die Legende am unteren Rand leicht abgeschnitten sein. Die Grenze betrifft ApexCharts. Da es nur eine minimaler Schnitt ist, ist das Gesamtbild immernoch ein Donutdiagramm und somit akzeptabel.
+Zusätzlich ist zu beachten dass bei einem weißen Diagrammhintergrund und weißen Beschriftungen die Werte im eingefügten Bild nicht mehr lesbar sind, wenn es sich um eine mobile UI Ansicht handelt.
+
+[Bild]
 
 ---
 
@@ -132,7 +139,11 @@ Es soll herausgefunden werden ob die zugrunde liegenden Daten eines Diagramms im
 
 ### Ergebnis
 
+Ein `ContentControl` kann einem eingefügten Bild zugeordnet und mit einem eindeutigen Tag versehen werden, sodass mehrere Diagramme im Dokument unterscheidbar bleiben. Ähnlich verhält sieht es sich mit customXmlParts aus. Diese werden ebenfalls im Dokument selbst als XML gespeichert und bleiben damit persistent erhalten. In Konbination mit ContentControls und customsXmlParts ist es möglich für ein beliebiges eingefügtes Bild Daten abzuspeichern und später wieder aufzurufen.
+
 ### Nutzbarkeit
+
+Da der ContentControl versteckt werden kann, ist er für den Nutzer nicht sichtbar und das Dokument wirkt unverändert. Solange das Bild nicht gelöscht wird, bleibt der zugehörige ContentControl mit seinem Tag erhalten. Der Nutzer bemerkt nicht dass dem Bild ein ContentControl zugeordnet ist und interagiert weiterhin mit einem ganz normalen Word-Bild. Wird jedoch ein Bild mit ContentControls im Dokument gelöscht, bleiben die zugehörigen customXmlParts weiterhin im Dokument bestehen und werden nicht automatisch entfernt. Um Einträge auch aus dem customXmlParts zu bereinigen, muss der Nutzer aufgefordert werden das Dokument einmal zu synchronisieren, damit das Add-in die nicht mehr benötigten customXmlParts gezielt löschen kann. Bei einer großen Anzahl an gespeicherten customXmlParts kann dies die Ladezeit des Dokuments negativ beeinflussen.
 
 ---
 
@@ -161,4 +172,8 @@ Es soll herausgefunden werden ob die relevanten Eigenschaften eines bestehenden 
 
 ### Ergebnis
 
+Die Eigenschaften `width, height, altTextDescription und altTextTitle` des bestehenden Bildes können vor dem Ersetzen erfolgreich ausgelesen und auf das neu eingefügte Bild übertragen werden.
+
 ### Nutzbarkeit
+
+Die Übertragung der Formatierungseigenschaften ist auf `width, height, altTextTitle und altTextDescription` beschränkt. Weitergehende Formatierungen wie Rotation, Drehung oder individuelle Styling-Anpassungen werden von der Office.js API nicht unterstützt und gehen beim Ersetzen unwiederbringlich verloren. Der Nutzer muss darauf hingewiesen werden dass diese Anpassungen nach einer Aktualisierung des Diagramms manuell erneut vorgenommen werden müssen.
