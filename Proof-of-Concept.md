@@ -27,12 +27,13 @@ Es soll herausgefunden werden ob ein mit ApexCharts erstelltes Diagramm ohne zus
 
 Der POC war erfolgreich. ApexCharts liefert ein Base64-kodiertes PNG, das von `insertInlinePictureFromBase64()` direkt und ohne zusätzliche Konvertierungsschritte akzeptiert wird. Das Diagramm ist nach dem Einfügen im Word-Online-Dokument sichtbar.
 
-[Bild]
+<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/d9fa964c-2e28-4b99-92dc-4115e28f8200" />
 
 ### Nutzbarkeit
 
 Im Add-in kann mit dem Diagramm interagiert werden. Sobald es in das Word-Dokument eingefügt wird, handelt es sich um ein statisches Bild. Eine nachträgliche Interaktion mit dem Diagram ist nicht mehr möglich. Dies ist eine Grenze von `insertInlinePictureFromBase64()`, da die Methode ausschließlich Standbilder in das Dokument einbetten kann und Office-js keine Möglichekit bietet echte Diagramme in ein Word Online Dokument einzubinden. Zusätzlich ist zu beachten dass bei einer kleinen Add-in-Fenstergröße mit vielen Datenpunkten, Spalten oder Reihen die Werte im Diagramm sehr klein werden und sich gegenseitig überschneiden können. Dies beeinträchtigt die Lesbarkeit des Diagramms
 
+<img width="235" height="179" alt="image" src="https://github.com/user-attachments/assets/d947f819-8916-41c4-a19a-78f03eeb2006" />
 
 
 ---
