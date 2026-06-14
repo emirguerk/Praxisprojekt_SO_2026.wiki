@@ -1,6 +1,6 @@
 Um die Ergebnisse und die Nutzbarkeit zu untersuchen wurde zu jedem POC folgende Änderungen Codetechnisch gemacht: [POC-Commit](https://github.com/emirguerk/Praxisprojekt_SO_2026/commit/03d8041a8ca453f4b8493f32fc30e8bc39251fb7)
 
-Die POCs wurden in einem tag branch daraufhin gespeichert: [POC-tag](https://github.com/emirguerk/Praxisprojekt_SO_2026/releases/tag/Proof-of-Concept)
+Die POCs wurden in einem tag branch daraufhin gespeichert: [POC-Tag](https://github.com/emirguerk/Praxisprojekt_SO_2026/releases/tag/Proof-of-Concept)
 
 ## POC: Kann man ApexCharts Diagramme als Bild in Word Online einfügen
 
