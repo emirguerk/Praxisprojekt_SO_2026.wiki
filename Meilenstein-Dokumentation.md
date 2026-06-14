@@ -110,8 +110,6 @@ Hello World UI:
 
 ***
 
-***
-
 ### Meilenstein 3: UX Konzept mit Workflows definieren
 
 **Deadline:** 14.06.2026
