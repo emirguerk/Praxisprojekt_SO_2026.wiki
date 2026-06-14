@@ -109,3 +109,31 @@ Hello World UI:
 * POC aufbauen und implementieren
 
 ***
+
+***
+
+### Meilenstein 3: UX Konzept mit Workflows definieren
+
+**Deadline:** 14.06.2026
+
+**Was ist das Ziel?**
+
+* POCs zu den Workflows aufstelle, implementieren und deren Nutzbarkeit untersuchen
+
+**Was wurde gemacht?**
+
+* Technischen Grenzen und Möglichkeiten
+* POC implementiert
+* Nutzbarkeit unteruscht
+
+**Wo gab es Probleme? Was wurde gemacht um das Problem zu lösen?**
+
+* GROßER Zeitdruck. Es gab keine richtige Lösung dafür, weil Arbeit und andere Module sind im Konflikt gewesen.
+
+**Bilddokumentation?**
+
+**Was wird als nächstes gemacht?**
+
+* UI-Design in Figma
+
+***
