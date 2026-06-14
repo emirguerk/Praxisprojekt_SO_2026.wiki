@@ -110,7 +110,7 @@ Hello World UI:
 
 ***
 
-### Meilenstein 3: UX Konzept mit Workflows definieren
+### Meilenstein 4: Technische Analyse Office.js mit POCs
 
 **Deadline:** 14.06.2026
 
