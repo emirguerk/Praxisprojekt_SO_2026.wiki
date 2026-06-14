@@ -25,7 +25,13 @@ Es soll herausgefunden werden ob ein mit ApexCharts erstelltes Diagramm ohne zus
 
 ### Ergebnis
 
+Der POC war erfolgreich. ApexCharts liefert ein Base64-kodiertes PNG, das von `insertInlinePictureFromBase64()` direkt und ohne zusätzliche Konvertierungsschritte akzeptiert wird. Das Diagramm ist nach dem Einfügen im Word-Online-Dokument sichtbar.
+
+[Bild]
+
 ### Nutzbarkeit
+
+Im Add-in kann mit dem Diagramm interagiert werden. Sobald es in das Word-Dokument eingefügt wird, handelt es sich um ein statisches Bild. Eine nachträgliche Interaktion mit dem Diagram ist nicht mehr möglich. Dies ist eine Grenze von `insertInlinePictureFromBase64()`, da die Methode ausschließlich Standbilder in das Dokument einbetten kann und Office-js keine Möglichekit bietet echte Diagramme in ein Word Online Dokument einzubinden.
 
 ---
 
@@ -55,7 +61,11 @@ Es soll herausgefunden werden ob getSelection() zuverlässig die aktuelle Cursor
 
 ### Ergebnis
 
+Der POC war erfolgreich. `getSelection()` liefert ein gültiges Range-Objekt zurück, das die aktuelle Cursor-Position im Dokument repräsentiert. Das Diagramm wird an der Stelle eingefügt, an der sich der Cursor zum Zeitpunkt des Einfügens befindet.
+
 ### Nutzbarkeit
+
+Das Einfügen an der Cursor-Position funktioniert zuverlässig. Die Office.js API unterstützt jedoch keine Mehrfachauswahl, sodass ein Diagramm immer nur an genau eine Stelle gleichzeitig eingefügt werden kann. Möchte ein Nutzer dasselbe Diagramm an mehreren Stellen im Dokument platzieren, muss der Einfügevorgang mehrfach manuell wiederholt werden.
 
 ---
 
@@ -86,7 +96,10 @@ Es soll herausgefunden werden ob ein Base64 Bild zuverlässig an der vorher ermi
 
 ### Ergebnis
 
+Der POC war erfolgreich. Das Base64-kodierte Bild wird über `insertInlinePictureFromBase64()` ohne Fehler eingefügt und ist im Word-Online-Dokument klar sichtbar.
+
 ### Nutzbarkeit
+
 
 ---
 
