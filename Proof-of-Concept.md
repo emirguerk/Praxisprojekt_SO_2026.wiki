@@ -105,9 +105,19 @@ Der POC war erfolgreich. Das Base64-kodierte Bild wird über `insertInlinePictur
 
 Das eingefügte Diagramm verhält sich wie ein echtes Word-Bild. Es kann in der Größe angepasst, verschoben, angepasst werden. Bei einer Skalierung ist das Bild minimal verpixelt, die jedoch das nicht unschärfer machen und die Lesbarkeit des Diagramms nicht beeinträchtigen.
 Bei Donut-Diagrammen mit vielen Elementen kann die Legende am unteren Rand leicht abgeschnitten sein. Die Grenze betrifft ApexCharts. Da es nur eine minimaler Schnitt ist, ist das Gesamtbild immernoch ein Donutdiagramm und somit akzeptabel.
-Zusätzlich ist zu beachten dass bei einem weißen Diagrammhintergrund und weißen Beschriftungen die Werte im eingefügten Bild nicht mehr lesbar sind, wenn es sich um eine mobile UI Ansicht handelt.
 
-[Bild]
+<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/d960775d-a9ac-4673-8045-a7990fb45917" />
+
+Zusätzlich ist zu beachten dass bei einem weißen Diagrammhintergrund und weißen Beschriftungen die Werte im eingefügten Bild nicht mehr lesbar sind, wenn es sich um eine mobile UI Ansicht handelt. In einem Donutdiagramm werden Beschriftungen abgeschnitten, wenn man in einer mobilen Ansicht versucht ein Diagramm zu erzeugen, wodurch Inhalt und Context Angaben im Diagram verloren gehen.
+
+<img width="500" height="150" alt="image" src="https://github.com/user-attachments/assets/0aeb0197-04af-4cf6-b244-a092cec7ce81" />
+
+
+Außerdem erscheint eine Scrollbar auf dem Bild welche sich nicht anklicken lässt und dem Nutzer verwirrend wird, weil der Nutzer versuchen wird mit der Scrollabr zu interagieren.
+
+<img width="500" height="150" alt="image" src="https://github.com/user-attachments/assets/47695f17-eccc-4945-87a5-59f4cadc8c82" />
+
+Aus diesen Erkenntnissen sollte man mitnehmen, dass eine mobile Ansicht Eingrschänkter sein muss wenn man ein Diagramm erzeugen will. Ansonsten wirkt das Bild beim einfügen sehr instabil, es fehlen Inhalte oder eine Scrollbar erscheint mit der man nicht interagieren kann.
 
 ---
 
