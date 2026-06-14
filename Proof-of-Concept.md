@@ -154,7 +154,7 @@ Es soll herausgefunden werden ob die zugrunde liegenden Daten eines Diagramms im
 
 ### Ergebnis
 
-Ein `ContentControl` kann einem eingefügten Bild zugeordnet und mit einem eindeutigen Tag versehen werden, sodass mehrere Diagramme im Dokument unterscheidbar bleiben. Ähnlich verhält sieht es sich mit customXmlParts aus. Diese werden ebenfalls im Dokument selbst als XML gespeichert und bleiben damit persistent erhalten. In Konbination mit ContentControls und customsXmlParts ist es möglich für ein beliebiges eingefügtes Bild Daten abzuspeichern und später wieder aufzurufen.
+Ein `ContentControl` kann einem eingefügten Bild zugeordnet und mit einem eindeutigen Tag versehen werden, sodass mehrere Diagramme im Dokument unterscheidbar bleiben. Ähnlich verhält sieht es sich mit customXmlParts aus. Dabei werden Diagramm Daten im Dokument selbst als custom XML gespeichert und bleiben damit persistent erhalten. In Konbination mit ContentControls und customsXmlParts ist es möglich für ein beliebiges eingefügtes Bild Daten abzuspeichern und später wieder aufzurufen.
 
 ### Nutzbarkeit
 
