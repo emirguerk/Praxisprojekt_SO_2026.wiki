@@ -143,7 +143,7 @@ In dieser Phase wird der Nutzungskontext im Hinblick auf die erste Forschungsfra
 
 In dieser Phase werden die technischen Möglichkeiten und Grenzen der Office.js‑API systematisch untersucht und dokumentiert. Auf Basis dieser Recherche sollen Proofs of Concept für die Workflows entstehen.
 
-* [Technischen Möglichkeiten und Grenzen der Office.js‑API](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Technischen-M%C3%B6glichkeiten-und-Grenzen-der-Office.js%E2%80%91API)
+* [Technischen Möglichkeiten und Grenzen der Office.js‑API](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Technische-M%C3%B6glichkeiten-und-Grenzen-der-Office.js%E2%80%91API)
 * [Nutzbarkeit an den Workflows untersuchen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Proof-of-Concept)
 * [POCs aufstellen für die Workflows](https://github.com/emirguerk/Praxisprojekt_SO_2026/releases/tag/Proof-of-Concept)
 
