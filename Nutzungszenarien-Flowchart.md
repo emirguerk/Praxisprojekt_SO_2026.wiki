@@ -1,10 +1,10 @@
 ## Erstellen Workflow
 
-<img width="800" height="245" alt="Praxisprojekt_Bachelorarbeit (3)" src="https://github.com/user-attachments/assets/41aec5eb-aa55-46f4-97be-effb337cc024" />
+<img width="800" height="245" alt="Praxisprojekt_Bachelorarbeit (3)" src="https://github.com/user-attachments/assets/3defbbfe-1fce-4cb3-a5fc-d83d84f082af" />
 
 ## Vorschau Workflow
 
-<img width="800" height="270" alt="Praxisprojekt_Bachelorarbeit (4)" src="https://github.com/user-attachments/assets/d4eb8f10-cf89-4a88-b04b-9f0b07c9ee85" />
+<img width="800" height="245" alt="Praxisprojekt_Bachelorarbeit (4)" src="https://github.com/user-attachments/assets/7dcd990b-153b-4613-a8f7-63f64df28045" />
 
 ## Einfügen Workflow
 
