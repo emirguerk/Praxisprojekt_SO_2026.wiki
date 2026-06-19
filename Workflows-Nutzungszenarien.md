@@ -30,7 +30,11 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 * **1. a:** Wenn das Add-in gestartet wurde aus dem [Workflow Diagramm aktuallisieren](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-aktuallisieren) kommt, lädt das Add-In die Daten aus einem bestehenden Diagramm
 
-* **2. a:** Wenn der Nutzer den Diagramm Typen ändern will, soll die UI einen Lade screen anzeigen und der neue Diagram Typ soll danach sichtbar sein. <ul><li>Die primären Benutzer müssen den Diagrammtyp direkt im Add-in auswählen und wechseln können.</li><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
+* **2. a:** Wenn der Nutzer den Diagramm Typen ändern will, soll die UI einen Lade screen anzeigen und der neue Diagram Typ soll danach sichtbar sein. Wenn die Tablle invalide Einträge aufweist soll es weiter gehen mit 4. a.<ul><li>Die primären Benutzer müssen den Diagrammtyp direkt im Add-in auswählen und wechseln können.</li><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
+
+  **2. b:** Wenn sich das aktuelle Diagramm nicht neu rendert, wenn sich Daten verändern, kann der Nutzer ein Update View Button betätigen um die aktuelle Ansicht zu aktuallisieren. Wenn die Tablle invalide Einträge aufweist soll es weiter gehen mit 4. a.
+
+  **2. - 3. a:** Der Nutzer will die Vorschau in ausreichender Größe sehen, um besser beurteilen zu können. Dazu klickt er auf ein Zoomen-Button <ul><li>Die primären Benutzer müssen die Vorschau in einer ausreichenden Größe öffnen können, um Details wie Beschriftungen und Achsen beurteilen zu können.</li></ul>
 
   **2. - 4. a:** Wenn der Nutzer Hilfe braucht, kann er diese anfordern. Es startet der Hilfe Workflow -> [HILE](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#hilfe) <ul><li>Die primären Benutzer müssen in jedem Schritt der Diagrammerstellung eine Hilfe erkennen und aufrufen können</li><li>Die Hilfe darf den Diagrammerstellungsprozess nicht blockieren.</li></ul>
 
@@ -68,15 +72,15 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 * **2. - 3. a:** Der Nutzer will die Vorschau in ausreichender Größe sehen, um besser beurteilen zu können. Dazu klickt er auf ein Zoomen-Button <ul><li>Die primären Benutzer müssen die Vorschau in einer ausreichenden Größe öffnen können, um Details wie Beschriftungen und Achsen beurteilen zu können.</li></ul>
 
-  **2. - 3. b:** Wenn der Nutzer den Diagramm Typen ändern will, soll die UI einen Lade screen anzeigen und der neue Diagram Typ soll danach sichtbar sein. <ul><li>Die primären Benutzer müssen den Diagrammtyp direkt im Add-in auswählen und wechseln können.</li><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
-
-* **3. a:** Das System zeigt ob das Diagramm seit der letzten Vorschau verändert wurde. Falls nein wird die Vorschau nicht aktualisiert. <ul><li>Die primären Benutzer müssen von der ausreichenden Größe einen Schritt zurückgehen können, um die Daten zu verändern, und die Vorschau muss die geänderten Daten sofort aktualisiert anzeigen.</li></ul>
+  **2. b:** Wenn der Nutzer den Diagramm Typen ändern will, soll die UI einen Lade screen anzeigen und der neue Diagram Typ soll danach sichtbar sein. <ul><li>Die primären Benutzer müssen den Diagrammtyp direkt im Add-in auswählen und wechseln können.</li><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
 
 * **2. - 4. a:** Der Nutzer möchte zurück zum Workflow Diagramm erstellen und klickt auf zurück-button <ul><li>Die primären Benutzer müssen zwischen den Schritten vor- und zurücknavigieren können, ohne bereits eingegebene Daten zu verlieren.</li></ul>
 
   **2. - 4. b:** Wenn der Nutzer Hilfe braucht, kann er diese anfordern. Es startet der Hilfe Workflow -> [HILE](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#hilfe) <ul><li>Die primären Benutzer müssen in jedem Schritt der Diagrammerstellung eine Hilfe erkennen und aufrufen können</li><li>Die Hilfe darf den Diagrammerstellungsprozess nicht blockieren.</li></ul>
 
   **2. - 4. c:** Der Nutzer möchte den Workflow abbrechen <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
+
+* **3. a:** Wenn sich das aktuelle Diagramm nicht neu rendert, wenn sich Daten verändern, kann der Nutzer ein Update View Button betätigen um die aktuelle Ansicht zu aktuallisieren.
 
 **Ergebnis:** Das Diagramm ist nach den Wünschen des Nutzers angepasst und der Nutzer kann mit dem Einfügen Workflow fortfahren.
 
