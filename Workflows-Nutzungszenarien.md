@@ -106,7 +106,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Alternativszenarien:**
 
-* **2. a:** Wenn es sich um eine Aktualisierung handelt startet der Workflow [Diagramm Bild-Eigenschaften beibehalten](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-bild-eigenschaften-beibehalten)
+ **2. a:** Wenn es sich um eine Aktualisierung handelt startet der Workflow [Diagramm Bild-Eigenschaften beibehalten](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-bild-eigenschaften-beibehalten)
 
  **2. b:** Das Einfügen schlägt fehl weil Office.js einen Fehler wirft <ul><li>Die primären Benutzer müssen Fehlermeldungen verfügbar haben um wissen zu können was nicht funktioniert hat und wie sie das Problem beheben können.</li></ul>
 
