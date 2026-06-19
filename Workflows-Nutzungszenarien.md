@@ -30,13 +30,13 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 * **1. a:** Wenn das Add-in gestartet wurde aus dem [Workflow Diagramm aktuallisieren](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-aktuallisieren) kommt, lädt das Add-In die Daten aus einem bestehenden Diagramm
 
-* **4. a:** Der Nutzer gibt ungültige Daten ein und es erscheint eine Fehlermeldung. Die Fehlerquelle wird rot markiert. <ul><li>Die primären Benutzer müssen anhand der Fehlermeldung erkennen können, wie der Fehler behoben werden kann.</li><li>Die primären Benutzer müssen eine Fehlermeldung neben der fehlerhaften Datenzelle erkennen können, um den Fehler identifizieren zu können.</li></ul>
-
 * **2. a:** Wenn der Nutzer den Diagramm Typen ändern will, soll die UI einen Lade screen anzeigen und der neue Diagram Typ soll danach sichtbar sein. <ul><li>Die primären Benutzer müssen den Diagrammtyp direkt im Add-in auswählen und wechseln können.</li><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
 
   **2. - 4. a:** Wenn der Nutzer Hilfe braucht, kann er diese anfordern. Es startet der Hilfe Workflow -> [HILE](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#hilfe) <ul><li>Die primären Benutzer müssen in jedem Schritt der Diagrammerstellung eine Hilfe erkennen und aufrufen können</li><li>Die Hilfe darf den Diagrammerstellungsprozess nicht blockieren.</li></ul>
 
   **2. - 4. b:** Der Nutzer möchte den Workflow abbrechen <ul><li>Die primären Benutzer müssen beim erstellen oder einfügen eines Diagramms eine Abbruchmöglichkeit erkennen und auswählen können.</li></ul>
+
+* **4. a:** Der Nutzer gibt ungültige Daten ein und es erscheint eine Fehlermeldung. Die Fehlerquelle wird rot markiert. <ul><li>Die primären Benutzer müssen anhand der Fehlermeldung erkennen können, wie der Fehler behoben werden kann.</li><li>Die primären Benutzer müssen eine Fehlermeldung neben der fehlerhaften Datenzelle erkennen können, um den Fehler identifizieren zu können.</li></ul>
 
 **Ergebnis:** Alle Daten sind gültig und der Nutzer kann mit dem nächsten Schritt den Diagramm Vorschau Workflow starten.
 
