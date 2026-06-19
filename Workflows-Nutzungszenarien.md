@@ -68,7 +68,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Alternativszenarien:**
 
-* **1. a:** Falls der Nutzer bereits eine Vorschau erstellt hatte werden diese Anpassungen geladen <ul><li>Die primären Benutzer müssen zwischen den Schritten vor- und zurücknavigieren können, ohne bereits eingegebene Daten zu verlieren.</li></ul>
+* **1. a:** Wenn der Worklfow aus Diagramm aktuallisieren kommt und der Nutzer bereits eine Vorschau erstellt hatte werden diese Anpassungen geladen <ul><li>Die primären Benutzer müssen zwischen den Schritten vor- und zurücknavigieren können, ohne bereits eingegebene Daten zu verlieren.</li></ul>
 
 * **2. - 3. a:** Der Nutzer will die Vorschau in ausreichender Größe sehen, um besser beurteilen zu können. Dazu klickt er auf ein Zoomen-Button <ul><li>Die primären Benutzer müssen die Vorschau in einer ausreichenden Größe öffnen können, um Details wie Beschriftungen und Achsen beurteilen zu können.</li></ul>
 
