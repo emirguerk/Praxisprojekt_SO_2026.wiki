@@ -28,7 +28,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Alternativszenarien:**
 
-* **1. a:** Wenn im Dokument Diagramme entfernt wurden muss der Nutzer das Dokument mit den Add-in Syncen, damit das Add-in auf dem aktuellen Stand ist, welche Diagramme noch zur Verfügung stehen. <ul><li>Die primären Benutzer müssen erkennen können dass nach dem Entfernen eines Diagramms aus dem Dokument das Add-in aktualisiert werden muss und das entfernte Diagramm nicht mehr zur Bearbeitung angezeigt wird.</li></ul>
+* **1. a:** Wenn im Dokument Diagramme entfernt wurden muss der Nutzer das Dokument mit den Add-in Syncen, damit das Add-in auf dem aktuellen Stand ist, welche Diagramme noch zur Verfügung stehen oder aus dem Dokument entfernt wurden. Der Workflow wird beendet. <ul><li>Die primären Benutzer müssen erkennen können dass nach dem Entfernen eines Diagramms aus dem Dokument das Add-in aktualisiert werden muss und das entfernte Diagramm nicht mehr zur Bearbeitung angezeigt wird.</li></ul>
 
   **1. b:** Wenn das Add-in gestartet wurde aus dem [Workflow Diagramm aktuallisieren](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-aktuallisieren) kommt, lädt das Add-In die Daten aus einem bestehenden Diagramm
 
@@ -136,7 +136,8 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Alternativszenarien:**
 
-* **1. a:** Wenn im Dokument Diagramme entfernt wurden muss der Nutzer das Dokument mit den Add-in Syncen, damit das Add-in auf dem aktuellen Stand ist, welche Diagramme noch zur Verfügung stehen <ul><li>Die primären Benutzer müssen erkennen können dass nach dem Entfernen eines Diagramms aus dem Dokument das Add-in aktualisiert werden muss und das entfernte Diagramm nicht mehr zur Bearbeitung angezeigt wird.</li></ul>
+* **1. a:** Wenn im Dokument Diagramme entfernt wurden muss der Nutzer das Dokument mit den Add-in Syncen, damit das Add-in auf dem aktuellen Stand ist, welche Diagramme noch zur Verfügung stehen oder aus dem Dokument entfernt wurden. Der Workflow wird beendet
+ <ul><li>Die primären Benutzer müssen erkennen können dass nach dem Entfernen eines Diagramms aus dem Dokument das Add-in aktualisiert werden muss und das entfernte Diagramm nicht mehr zur Bearbeitung angezeigt wird.</li></ul>
 
 **Ergebnis:** Das Add-In hat erfolgreich die Daten aus einem bestehenden Diagramm auslesen können und hat den startet den [Workflow Diagramm erstellen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-erstellen)
 
