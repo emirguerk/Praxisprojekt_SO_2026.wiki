@@ -28,7 +28,9 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Alternativszenarien:**
 
-* **1. a:** Wenn das Add-in gestartet wurde aus dem [Workflow Diagramm aktuallisieren](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-aktuallisieren) kommt, lädt das Add-In die Daten aus einem bestehenden Diagramm
+* **1. a:** Wenn im Dokument Diagramme entfernt wurden muss der Nutzer das Dokument mit den Add-in Syncen, damit das Add-in auf dem aktuellen Stand ist, welche Diagramme noch zur Verfügung stehen. <ul><li>Die primären Benutzer müssen erkennen können dass nach dem Entfernen eines Diagramms aus dem Dokument das Add-in aktualisiert werden muss und das entfernte Diagramm nicht mehr zur Bearbeitung angezeigt wird.</li></ul>
+
+  **1. b:** Wenn das Add-in gestartet wurde aus dem [Workflow Diagramm aktuallisieren](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-aktuallisieren) kommt, lädt das Add-In die Daten aus einem bestehenden Diagramm
 
 * **2. a:** Wenn der Nutzer den Diagramm Typen ändern will, soll die UI einen Lade screen anzeigen und der neue Diagram Typ soll danach sichtbar sein. Wenn die Tablle invalide Einträge aufweist soll es weiter gehen mit 4. a.<ul><li>Die primären Benutzer müssen den Diagrammtyp direkt im Add-in auswählen und wechseln können.</li><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
 
@@ -132,7 +134,9 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 2. Das Add-In lädt Informationen aus dem Diagramm und startet den [Workflow Diagramm erstellen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien/#diagramm-erstellen) <ul><li>Die primären Benutzer müssen ein bereits eingefügtes Diagramm im Add-in öffnen und direkt bearbeiten können, ohne es zuerst löschen zu müssen.</li><li>Die primären Benutzer müssen die zugrunde liegenden Daten eines Diagramms direkt im Add-in öffnen und bearbeiten können.</li></ul>
 
-**Alternativszenarien:** keine
+**Alternativszenarien:**
+
+* **1. a:** Wenn im Dokument Diagramme entfernt wurden muss der Nutzer das Dokument mit den Add-in Syncen, damit das Add-in auf dem aktuellen Stand ist, welche Diagramme noch zur Verfügung stehen. <ul><li>Die primären Benutzer müssen erkennen können dass nach dem Entfernen eines Diagramms aus dem Dokument das Add-in aktualisiert werden muss und das entfernte Diagramm nicht mehr zur Bearbeitung angezeigt wird.</li></ul>
 
 **Ergebnis:** Das Add-In hat erfolgreich die Daten aus einem bestehenden Diagramm auslesen können und hat den startet den [Workflow Diagramm erstellen](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Workflows-Nutzungszenarien#diagramm-erstellen)
 
