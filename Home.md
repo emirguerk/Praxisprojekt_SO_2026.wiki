@@ -153,7 +153,7 @@ In dieser Phase werden die technischen MÃ¶glichkeiten und Grenzen der Office.jsâ
 
 In dieser Phase wird die UI in Figma gebaut.
 
-* [Style Guide - Design]()
+* [Style Guide - Design](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Style-Guide-%E2%80%90-Design)
 
 ### Meilenstein 6: Implementierung
 
