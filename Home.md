@@ -153,7 +153,7 @@ In dieser Phase werden die technischen MÃ¶glichkeiten und Grenzen der Office.jsâ
 
 In dieser Phase wird die UI in Figma gebaut.
 
-* TBD
+* [Style Guide - Design]()
 
 ### Meilenstein 6: Implementierung
 
