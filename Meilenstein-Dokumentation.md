@@ -156,5 +156,6 @@ Hello World UI:
 **Was wird als nächstes gemacht?**
 
 * Implementierung des Prototyps
+* Github Guide und Deployment
 
 ***
