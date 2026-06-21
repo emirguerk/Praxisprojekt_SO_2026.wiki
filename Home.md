@@ -161,7 +161,10 @@ In dieser Phase wird die UI in Figma gebaut.
 
 In dieser Phase wird das Add-in vollständig entwickelt und umgesetzt.
 
-* TBD
+* Add-in Task Pane
+* Add-in Dialog für Diagramm bearbeiten, Diagramm vorschau und Diagramme einfügen
+* Hilfe Seiten
+* Github Guide und Deployment
 
 ### Meilenstein 7: Abschlussvortrag
 
