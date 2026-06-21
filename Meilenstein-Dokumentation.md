@@ -136,6 +136,9 @@ Hello World UI:
 
 ***
 
+
+### Meilenstein 5: UX Design in Figma
+
 **Deadline:** 21.06.2026
 
 **Was ist das Ziel?**
