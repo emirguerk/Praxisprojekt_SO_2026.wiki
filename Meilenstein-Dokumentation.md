@@ -135,3 +135,26 @@ Hello World UI:
 * UI-Design in Figma
 
 ***
+
+**Deadline:** 21.06.2026
+
+**Was ist das Ziel?**
+
+* Ein UX Design erstellen auf Grundlage der Workflows
+
+**Was wurde gemacht?**
+
+* UI-Figma Design
+* Style Guide
+
+**Wo gab es Probleme? Was wurde gemacht um das Problem zu lösen?**
+
+* Keine Probleme
+
+**Bilddokumentation?** siehe [Style Guide](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Style-Guide-%E2%80%90-Design)
+
+**Was wird als nächstes gemacht?**
+
+* Implementierung des Prototyps
+
+***
