@@ -162,3 +162,28 @@ Hello World UI:
 * Github Guide und Deployment
 
 ***
+
+### Meilenstein 6: Implementierung Part 1
+
+**Deadline:** 05.07.2026
+
+**Was ist das Ziel?**
+
+* Implementierung starten und überlegen wie die Datenstruktur auszusehen hat
+
+**Was wurde gemacht?**
+
+* TaskPane
+* Tabelle bearbeiten
+
+**Wo gab es Probleme? Was wurde gemacht um das Problem zu lösen?**
+
+* Zu viele Issues die man implementieren muss. Zusätzlich kommen manchmal bugs hinein die zu fixen sind
+
+**Bilddokumentation?** siehe Video in Sciebo
+
+**Was wird als nächstes gemacht?**
+
+* Implementierung Part 2
+
+***
