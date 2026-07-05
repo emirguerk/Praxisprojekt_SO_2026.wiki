@@ -155,20 +155,30 @@ In dieser Phase wird die UI in Figma gebaut.
 
 * [Style Guide - Design](https://github.com/emirguerk/Praxisprojekt_SO_2026/wiki/Style-Guide-%E2%80%90-Design)
 
-### Meilenstein 6: Implementierung
+### Meilenstein 6: Implementierung Part 1
 
 **Deadline:** 05.07.2026
 
 In dieser Phase wird das Add-in vollständig entwickelt und umgesetzt.
 
 * Add-in Task Pane
-* Add-in Dialog für Diagramm bearbeiten, Diagramm vorschau und Diagramme einfügen
+* Add-in Dialog für Diagramm bearbeiten, ~~Diagramm vorschau und Diagramme einfügen~~
+* ~~Hilfe Seiten~~
+* ~~Github Guide und Deployment~~
+
+### Meilenstein 6: Implementierung Part 2
+
+**Deadline:** 19.07.2026
+
+In dieser Phase wird das Add-in vollständig entwickelt und umgesetzt.
+
+* Diagramm vorschau und Diagramme einfügen
 * Hilfe Seiten
 * Github Guide und Deployment
 
 ### Meilenstein 7: Abschlussvortrag
 
-**Deadline:** 06.07.2026 - 31.07.2026
+**Deadline:** 29.07.2026
 
 In dieser Phase werden die Ergebnisse des Projekts zusammengefasst und präsentiert.
 
