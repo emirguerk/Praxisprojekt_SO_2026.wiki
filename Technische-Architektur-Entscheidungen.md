@@ -57,3 +57,11 @@ Für die Erstellung der Diagramme im Add-in standen mehrere Bibliotheken zur Aus
 
 
 **Entscheidung:** Da sich Chart.js und ApexCharts.js in ihrem Features ähneln fiel die Entscheidung auf ApexCharts.js, weil es ein moderneres Design hat und der eingebauten Animationen, die dem Nutzer eine Vorschau ermöglichen.
+
+## Welche Diagrammtypen wurden ausgewählt und Warum genau diese drei Diagrammtypen:
+
+Die Auswahl der drei Diagrammtypen Balken, Linien und Kreisdiagramm orientiert sich an den in Microsoft Word Desktop verfügbaren Standarddiagrammtypen. Da es sich um einen einfachem Prototyp handelt der lediglich die technische Machbarkeit der Diagrammerstellung in Word Online prüfen soll, wurde bewusst eine kleine Auswahl getroffen. ApexCharts bietet eine Vielzahl weiterer Diagrammtypen die von sekundären Benutzern in einer späteren Weiterentwicklung eingebunden werden können.
+
+## Welche spezifischen Einstellungsmöglichkeiten haben Balken, Linien und Kreisdiagramm und Warum:
+
+Diese Einstellungsmöglichkeiten wurden gewählt um zu demonstrieren das man typspezifische Anpassungen ermöglichen kann. Beim Balkendiagramm kann zwischen horizontaler und vertikaler Ausrichtung gewählt werden. Beim Liniendiagramm stehen die Kurvenformen gerade, gestuft und gebogen zur Verfügung. Beim Kreisdiagramm kann zwischen einem klassischen Kreisdiagramm und einem Donut mit Gesamtwert gewählt werden. Auch hier gilt: sekundäre Benutzer können weitere Optionen in einer späteren Version ergänzen.
