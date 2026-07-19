@@ -187,3 +187,29 @@ Hello World UI:
 * Implementierung Part 2
 
 ***
+
+### Meilenstein 6: Implementierung Part 2
+
+**Deadline:** 05.07.2026
+
+**Was ist das Ziel?**
+
+* Implementierung und Deployment
+
+**Was wurde gemacht?**
+
+* Implementierung fertig
+* Deployment fertig
+* Hilfe Seiten und ReadMe geupdated
+
+**Wo gab es Probleme? Was wurde gemacht um das Problem zu lösen?**
+
+* keine Probleme
+
+**Bilddokumentation?** siehe Video in Sciebo
+
+**Was wird als nächstes gemacht?**
+
+* Abschlussvortrag
+
+***
