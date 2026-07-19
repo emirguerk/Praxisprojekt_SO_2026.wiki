@@ -190,7 +190,7 @@ Hello World UI:
 
 ### Meilenstein 6: Implementierung Part 2
 
-**Deadline:** 05.07.2026
+**Deadline:** 19.07.2026
 
 **Was ist das Ziel?**
 
