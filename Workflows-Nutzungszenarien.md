@@ -155,7 +155,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 **Ablauf mit Bezug auf Nutzungsanforderungen:**
 
-1. Es erscheint eine Frage an den Nutzer: "Möchten Sie die bestehenden Formatierungen wie Drehungen, Alt-Texte und Größen beibehalten?" <ul><li>Die primären Benutzer müssen beim Aktualisieren eines Diagramms erkennen können, dass bestehende Formatierungen wie Alt-Texte, Beschreibungen und Größen erhalten bleiben können. Drehungen gehen verloren.</li></ul>
+1. Es erscheint eine Frage an den Nutzer: "Möchten Sie die bestehenden Formatierungen wie  Alt-Texte, Beschreibungen und Größen beibehalten? Wenn Sie bestätigen gehen alle anderen Eigenschaften verloren." <ul><li>Die primären Benutzer müssen beim Aktualisieren eines Diagramms erkennen können, dass bestehende Formatierungen wie Alt-Texte, Beschreibungen und Größen erhalten bleiben können. Drehungen gehen verloren.</li></ul>
 
 2. Wenn Ja, wird das bestehende Diagramm im Dokument ersetzt und die bestehenden Formatierungen werden nicht entfernt
 
