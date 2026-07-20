@@ -16,7 +16,7 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 1. Der Nutzer startet den Workflow und das Add-in lädt und zeigt danach in einem Fortschrittsindikator im welchem Workflow mach sich gerade befindet <ul><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li><li>Die primären Benutzer müssen erkennen können, welche Schritte bereits abgeschlossen sind und welche noch folgen.</li><li>Der Nutzer sieht einen Fortschrittsindikator der zeigt welche Schritte bereits abgeschlossen sind und welche noch folgen.</li></ul>
 
-2. Der Nutzer sieht ein einfache Tabelle und gibt seine Daten ein und direkt daneben das aktuelle Diagramm <ul><li>Die primären Benutzer müssen in einer vertrauten Tabelle Daten in Zeilen und Spalten eingeben, bearbeiten und löschen können.</li></ul>
+2. Der Nutzer sieht ein einfache Tabelle und gibt seine Daten ein und direkt daneben das aktuelle Diagramm <ul><li>Die primären Benutzer müssen in einer vertrauten Tabelle Daten in Zeilen und Spalten eingeben, bearbeiten.</li></ul>
 
 3. Der Nutzer will zum nächsten Schritt navigiert werden. <ul><li>Die primären Benutzer müssen zwischen den Schritten vor- und zurücknavigieren können, ohne bereits eingegebene Daten zu verlieren.</li></ul>
 
