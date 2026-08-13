@@ -221,10 +221,4 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 4. Der Sekundäre Benutzer öffnet den Code und schaut sich die Struktur an <ul><li>Die sekundären Benutzer müssen einzelne Komponenten des Codes erkennen und gezielt anpassen können, ohne den gesamten Code verstehen zu müssen.</li></ul>
 
-**Alternativszenarien:**
-
-* **4. a:** Der Sekundäre Benutzer versteht eine Funktion nicht und sucht nach mehr Kontext in den Kommentaren <ul><li>Jede große Komponente im Code muss mit mindestens einem Kommentar versehen sein der erklärt was sie tut.</li></ul>
-
-  **4. b:** Der Sekundäre Benutzer findet keine passende Komponente und öffnet eine Grafik als Übersicht des Repositorys um die Struktur besser zu verstehen <ul><li>Eine Grafik im Repository muss beschreiben wie das Repository grafisch aufgebaut ist</li></ul>
-
 **Ergebnis:** Der Sekundäre Benutzer hat das Add-in erfolgreich lokal aufgesetzt, den Code verstanden und kann ihn gezielt anpassen.
