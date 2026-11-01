@@ -70,8 +70,6 @@ Die folgenden Nutzungsszenarien beschreiben wie ein Nutzer eine konkrete Aufgabe
 
 * **1. a:** Wenn der Worklfow aus Diagramm aktuallisieren kommt und der Nutzer bereits eine Vorschau erstellt hatte werden diese Anpassungen geladen <ul><li>Die primären Benutzer müssen zwischen den Schritten vor- und zurücknavigieren können, ohne bereits eingegebene Daten zu verlieren.</li></ul>
 
-* **2. - 3. a:** Der Nutzer will die Vorschau in ausreichender Größe sehen, um besser beurteilen zu können. Dazu klickt er auf ein Zoomen-Button <ul><li>Die primären Benutzer müssen die Vorschau in einer ausreichenden Größe öffnen können, um Details wie Beschriftungen und Achsen beurteilen zu können.</li></ul>
-
   **2. b:** Wenn der Nutzer den Diagramm Typen ändern will, soll die UI einen Lade screen anzeigen und der neue Diagram Typ soll danach sichtbar sein. <ul><li>Die primären Benutzer müssen den Diagrammtyp direkt im Add-in auswählen und wechseln können.</li><li>Die primären Benutzer müssen anhand des Ladeindikators erkennen können, dass ihre Aktion erfolgreich gestartet wurde und der Vorgang noch läuft.</li></ul>
 
 * **2. - 4. a:** Der Nutzer möchte zurück zum Workflow Diagramm erstellen und klickt auf zurück-button <ul><li>Die primären Benutzer müssen zwischen den Schritten vor- und zurücknavigieren können, ohne bereits eingegebene Daten zu verlieren.</li></ul>
